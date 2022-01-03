@@ -1,5 +1,6 @@
 # [Home](Home)
 # [Examples and guides](Examples-and-guides)
+  * [Starting-and-stopping-the-plugin](Starting and stopping the plugin)
   * [Macro time restrictions](Macro-time-restrictions)
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
   * [Media playlist with commercial interruptions](Media-playlist-with-commercial-interruptions)
