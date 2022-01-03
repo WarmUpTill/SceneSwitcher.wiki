@@ -1,0 +1,1 @@
+Welcome to the Advanced Scene Switcher wiki!
