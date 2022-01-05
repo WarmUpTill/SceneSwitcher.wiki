@@ -7,3 +7,4 @@
   * [Performing actions only when transitioning from A to B](Performing-actions-only-when-transitioning-from-A-to-B)
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
   * [Media playlist with commercial interruptions](Media-playlist-with-commercial-interruptions)
+  * [Split recording of stream into chunks](Automatically-split-recording-of-stream-into-chunks)
