@@ -1,1 +1,0 @@
-Below is a list of example what the plugin could be used for guides and how to use it.
