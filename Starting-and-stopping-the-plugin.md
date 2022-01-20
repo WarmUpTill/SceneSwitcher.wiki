@@ -6,8 +6,8 @@ Now General tab will open up and you start and stop the plugin by pressing the c
 
 ***
 
-You can also add a dock to control the scene switcher via View -> Docks -> Advanced Scene Switcher.
-
+You can also add a dock to control the scene switcher via View -> Docks -> Advanced Scene Switcher.  
+![](https://i.imgur.com/lzZimAL.png)
 ***
 
 Lastly you can also configure hotkeys to control the scene switcher in OBS' hotkey settings menu.  
