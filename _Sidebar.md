@@ -9,3 +9,4 @@
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
   * [Media playlist with commercial interruptions](Media-playlist-with-commercial-interruptions)
   * [Split recording of stream into chunks](Automatically-split-recording-of-stream-into-chunks)
+  * [Scene groups](Scene-groups)
