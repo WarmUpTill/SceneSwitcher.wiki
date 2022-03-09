@@ -3,6 +3,7 @@
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
   * [Creating a macro](Creating-a-macro)
   * [Macro time restrictions](Macro-time-restrictions)
+  * [Start other programs when starting OBS](Start-other-programs-when-starting-OBS)
   * [Automatically cycle through a list of scenes](Automatically-cycle-through-a-list-of-scenes)
   * [Advance through a list of scenes by hotkey](Advance-through-a-list-of-scenes-by-hotkey)
   * [Performing actions only when transitioning from A to B](Performing-actions-only-when-transitioning-from-A-to-B)
