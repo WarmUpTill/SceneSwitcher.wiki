@@ -16,5 +16,5 @@ To automatically unpause the "Run once example" on OBS startup you will have to 
 ![](https://obsproject.com/forum/attachments/runonceexampleunpause-png.81491/)  
 
 Note:  
-You might be tempted to use the "Plugin state" condition type in combination with "OBS is shutting down" to unpause the macro.  
-This will not work as at the stage where macros are run with the "OBS is shutting down" condition it is no longer possible to save any settings changes.
+You might be tempted to use the "Plugin state" condition type in combination with "OBS is shutting down" to unpause the macro.
+This will not work as at the stage where macros are run with the "OBS is shutting down" condition it is no longer possible to save any settings changes and thus the change regarding the pause state of the "Run once example" macro will not be persisted.
