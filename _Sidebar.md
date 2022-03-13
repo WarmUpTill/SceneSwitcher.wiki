@@ -10,5 +10,6 @@
 # Explanations
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
   * [Creating a macro](Creating-a-macro)
+  * [Pausing macros](Pausing-macros)
   * [Macro time restrictions](Macro-time-restrictions)
   * [Scene groups](Scene-groups)
