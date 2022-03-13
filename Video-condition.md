@@ -91,6 +91,10 @@ TODO
 
 TODO
 
+## Example (output has not changed)
+
+Have a look at the [creating a macro](Creating-a-macro#creating-a-new-macro) page for an example on how to automatically switch to a specified scene if the output of a video source has not changed for a specified amount of time.  
+
 ## Example (pattern match)
 
 TODO
