@@ -21,10 +21,10 @@ We start by creating a macro to show the color source if the pattern is found:
 
 ![VideoCondition1](https://user-images.githubusercontent.com/19472752/158251264-cdb92b15-7552-4b26-956c-b5a0e04f19c6.PNG)
 
-First we create a video condition and select "Display Source" as the video source to analyze (1), "matches pattern" as the type of check we want to perform (2), and which pattern file we want to use (3).  
+First we create a [video condition](Video-condition) and select "Display Source" as the video source to analyze (1), "matches pattern" as the type of check we want to perform (2), and which pattern file we want to use (3).  
 Next we add an action of type "Scene item visibility" to show the color source if the above condition is met. (4)  
 
-While this might already work as expected we can tweak the settings of video condition for better results and performance:
+While this might already work as expected we can tweak the settings of [video condition](Video-condition) for better results and performance:
 
 ![VideoCondition2](https://user-images.githubusercontent.com/19472752/158252407-72ea78a9-4cb5-4027-9d39-a74f497cfd57.PNG)
 
@@ -39,7 +39,7 @@ To achieve this we create a new pattern:
 
 ![SC2PatternWithAlpha](https://user-images.githubusercontent.com/19472752/158253510-d5887e2d-0dae-4ca1-b887-8acbcf4b6346.png)
 
-... and select it in the video condition (1).  
+... and select it in the [video condition](Video-condition) (1).  
 Then we check the "Use alpha channel as mask for pattern" option.
 
 Next we have to tweak the "Threshold" value to be used.  
