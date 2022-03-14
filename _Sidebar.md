@@ -5,6 +5,7 @@
   * [Advance through a list of scenes by hotkey](Advance-through-a-list-of-scenes-by-hotkey)
   * [Performing actions only when transitioning from A to B](Performing-actions-only-when-transitioning-from-A-to-B)
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
+  * [Activate overlay to hide parts of the screen](Activate-overlay-to-hide-parts-of-the-screen)
   * [Media playlist with commercial interruptions](Media-playlist-with-commercial-interruptions)
   * [Split recording of stream into chunks](Automatically-split-recording-of-stream-into-chunks)
 # Explanations
