@@ -10,5 +10,5 @@ You can also add a dock to control the scene switcher via View -> Docks -> Advan
 ![](https://i.imgur.com/lzZimAL.png)
 ***
 
-Lastly you can also configure hotkeys to control the scene switcher in OBS' hotkey settings menu.  
+Configuring hotkeys to control the scene switcher can be done in OBS' hotkey settings menu.  
 ![](https://obsproject.com/forum/attachments/hotkeys-png.66898/)
