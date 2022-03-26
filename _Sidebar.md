@@ -2,6 +2,7 @@
 # Example guides
   * [Start other programs when starting OBS](Start-other-programs-when-starting-OBS)
   * [Automatically cycle through a list of scenes](Automatically-cycle-through-a-list-of-scenes)
+  * [Toggle visibility of scene items on a timer](Toggle-visibility-of-scene-items-on-a-timer)
   * [Advance through a list of scenes by hotkey](Advance-through-a-list-of-scenes-by-hotkey)
   * [Performing actions only when transitioning from A to B](Performing-actions-only-when-transitioning-from-A-to-B)
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
