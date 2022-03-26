@@ -11,7 +11,7 @@ We will need to [create macros](Creating-a-macro) for the following functionalit
 * A macro handling the hotkey (*)
 
   
-(*) If you do not care about resetting the visibility of the sources (or other actions) after pausing / unpausing the main loop you will not have to set up separate macros for the hotkey handling or pausing / unpausing the main loop.  
+(*) If you do not care about resetting the visibility of the sources (or performing other actions) after pausing / unpausing the main loop you will not have to set up separate macros for the hotkey handling or pausing / unpausing the main loop.  
 A hotkey to simply toggle the pause state of a macro will automatically be created and can be used instead.
 
 ### The "main" loop
