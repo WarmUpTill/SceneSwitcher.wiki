@@ -6,9 +6,13 @@ In the following example we will set up a series of macros which allow us to ach
 We will need to [create macros](Creating-a-macro) for the following functionality:
 
 * A macro running the "main" loop
-* A macro to start the loop (and possibly reset the visibility)
-* A macro to stop the loop
-* A macro handling the hotkey
+* A macro to start the loop (*)
+* A macro to stop the loop (*)
+* A macro handling the hotkey (*)
+
+  
+(*) If you do not care about resetting the visibility of the sources (or other actions) after pausing / unpausing the main loop you will not have to set up separate macros for the hotkey handling or pausing / unpausing the main loop.  
+A hotkey to simply toggle the pause state of a macro will automatically be created and can be used instead.
 
 ### The "main" loop
 
@@ -54,4 +58,3 @@ This action will allow us to define a list of macros of which only one at a time
 ![Hotkey](https://user-images.githubusercontent.com/19472752/160250688-b9077510-348f-4342-bcd5-4deac7188ee1.PNG)  
 
 Make sure to set up a keybind for this new hotkey in the OBS settings menu.  
-
