@@ -25,7 +25,7 @@ Here we add a new macro by clicking the plus symbol on the lower left (2) and en
 
 
 Now we have to add the condition we want to trigger the automated scene switch by clicking the corresponding plus symbol (1) and selecting the type of the condition we want to use (2).
-As we want use video based scene switching we select the type "Video".
+As we want use video based scene switching we select the type "[Video](Video-condition)".
 
 ![](https://obsproject.com/forum/attachments/videocondition-png.75837/)
 
