@@ -1,4 +1,4 @@
-### What are macros?
+## What are macros?
 Macros allow you to perform an arbitrary amount of actions if a set of conditions is met.  
 Macros will only be checked and executed if the plugin is running.  
 See [here](Starting-and-stopping-the-plugin) how to start and stop the plugin.
@@ -62,7 +62,7 @@ Currently supported action types are:
 * Wait
 
 
-### Macro tab overview
+## Macro tab overview
 By default the "Macro" tab is the second tab of the settings window.
 
 The macro tab is mainly divided into three sections:
@@ -73,7 +73,7 @@ Each macro can be paused by unticking the checkbox next to its name.
 
 ![](https://i.imgur.com/8IAfibs.png)
 
-### Creating a new macro
+## Creating a new macro
 
 In the following example we will create a macro to automatically switch to a scene "test1" if the output of a video source has not changed for a specified amount of time.
 
