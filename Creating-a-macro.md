@@ -27,7 +27,7 @@ Currently supported condition types are:
 * Streaming
 * Studio mode
 * Timer
-* Video
+* [Video](Video-condition)
 * Virtual camera
 * Window title
 
