@@ -11,7 +11,7 @@
   * [Split recording of stream into chunks](Automatically-split-recording-of-stream-into-chunks)
 # Explanations
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
-  * [Creating a macro](Creating-a-macro)
+  * [Creating a macro](Creating-a-macro#creating-a-new-macro)
   * [Pausing macros](Pausing-macros)
   * [Macro time restrictions](Macro-time-restrictions)
   * [Video condition](Video-condition)
