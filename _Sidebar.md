@@ -16,3 +16,4 @@
   * [Macro time restrictions](Macro-time-restrictions)
   * [Video condition](Video-condition)
   * [Scene groups](Scene-groups)
+  * [Troubleshooting](Troubleshooting)
