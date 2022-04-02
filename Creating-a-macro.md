@@ -108,4 +108,4 @@ However we have to select the scene we want to switch to (1) the transition type
 
 ![](https://obsproject.com/forum/attachments/switchscenesettings-png.75841/)
 
-The macro is now set up and will be active if the plugin is running.
+The macro is now set up and will be active if the [plugin is running](Starting-and-stopping-the-plugin).
