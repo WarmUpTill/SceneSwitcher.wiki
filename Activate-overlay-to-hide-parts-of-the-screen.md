@@ -16,7 +16,7 @@ This image was created by simply taking a screenshot of the video source and cut
 
 ![SC2Pattern](https://user-images.githubusercontent.com/19472752/158250185-2cb45f95-a5d3-4465-9772-75943ec26ee5.png)
 
-Now we can [create our macros](Creating-a-macro) to automate the showing and hiding of the color source overlay.
+Now we can [create our macros](Macros#creating-a-new-macro) to automate the showing and hiding of the color source overlay.
 We start by creating a macro to show the color source if the pattern is found:
 
 ![VideoCondition1](https://user-images.githubusercontent.com/19472752/158251264-cdb92b15-7552-4b26-956c-b5a0e04f19c6.PNG)

@@ -3,7 +3,7 @@ In the following example we will set up a series of macros which allow us to ach
 * On a set interval the visibility of sources on a scene will be toggled so that only one of the source is visible at a time
 * The automated loop can be started and stopped via the press of a hotkey
 
-We will need to [create macros](Creating-a-macro) for the following functionality:
+We will need to [create macros](Macros#creating-a-new-macro) for the following functionality:
 
 * A macro running the "main" loop
 * A macro to start the loop (*)
