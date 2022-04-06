@@ -1,0 +1,1 @@
+Page was moved [here](Macros#creating-a-new-macro).
