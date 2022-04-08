@@ -15,6 +15,7 @@
   * [Creating a macro](Macros#creating-a-new-macro)
   * [Pausing macros](Pausing-macros)
   * [Macro time restrictions](Macro-time-restrictions)
+  * [Audio condition](Audio-condition)
   * [Video condition](Video-condition)
   * [Scene groups](Scene-groups)
   * [Troubleshooting](Troubleshooting)
