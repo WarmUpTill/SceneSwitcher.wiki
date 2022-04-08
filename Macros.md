@@ -4,7 +4,7 @@ Macros will only be checked and executed if the plugin is running.
 See [here](Starting-and-stopping-the-plugin) how to start and stop the plugin.
 
 Currently supported condition types are:
-* Audio
+* [Audio](Audio-condition)
 * Cursor position
 * Date and time
 * File
