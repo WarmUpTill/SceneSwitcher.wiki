@@ -5,7 +5,7 @@ See [here](Starting-and-stopping-the-plugin) how to start and stop the plugin.
 
 Currently supported condition types are:
 * [Audio](Audio-condition)
-* Cursor position
+* [Cursor position](Cursor-condition)
 * Date and time
 * File
 * Filter
