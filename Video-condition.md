@@ -7,7 +7,7 @@ The "Video" macro condition allows you to trigger actions when a video source ..
 These different options will be described in more detail below.
 
 ### Important note
-If a video source is currently not being rendered by OBS (e.g. if every instance the source is hidden) some check types might not work as you would expect.  
+If a video source is currently not being rendered by OBS (e.g. if every instance of the source is hidden) some check types might not work as you would expect.  
 You can work around this limitation by opening a "Windowed Projector" of the source by right-clicking on the particular source and choosing the "Windowed Projector (Source)" entry in the context menu.  
 
 ![WindowedProjector](https://user-images.githubusercontent.com/19472752/158076406-dbc9b97a-a5cc-4605-911a-805fbeb600ae.PNG)
