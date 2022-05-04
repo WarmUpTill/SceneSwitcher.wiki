@@ -9,6 +9,7 @@
   * [Activate overlay to hide parts of the screen](Activate-overlay-to-hide-parts-of-the-screen)
   * [Media playlist with commercial interruptions](Media-playlist-with-commercial-interruptions)
   * [Split recording of stream into chunks](Automatically-split-recording-of-stream-into-chunks)
+  * [Automatically switch scene if a game capture's target window no longer exists](Automatically-switch-scene-if-a-game-capture's-target-window-no-longer-exists)
 # Explanations
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
   * [Macros explained](Macros#what-are-macros)
