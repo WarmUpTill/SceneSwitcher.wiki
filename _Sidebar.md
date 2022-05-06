@@ -19,5 +19,6 @@
   * [Audio condition](Audio-condition)
   * [Cursor condition](Cursor-condition)
   * [Video condition](Video-condition)
+  * [Audio action](Audio-action)
   * [Scene groups](Scene-groups)
   * [Troubleshooting](Troubleshooting)
