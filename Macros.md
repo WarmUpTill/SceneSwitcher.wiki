@@ -33,7 +33,7 @@ Currently supported condition types are:
 
 Currently supported action types are:
 
-* Audio
+* [Audio](Audio-action)
 * File
 * Filter
 * Hotkey
