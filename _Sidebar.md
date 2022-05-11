@@ -21,5 +21,6 @@
   * [Cursor condition](Cursor-condition)
   * [Video condition](Video-condition)
   * [Audio action](Audio-action)
+  * [Random action](Random-action)
   * [Scene groups](Scene-groups)
   * [Troubleshooting](Troubleshooting)
