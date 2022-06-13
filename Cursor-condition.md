@@ -12,4 +12,4 @@ The current cursor position is displayed below the condition and it is also poss
 
 ## Cursor movement
 
-This type of check could be useful to make sure to highlight the cursor if it is moving or automatically detect inactivity if the cursor has not been moved for a while in combination with [time restrictions](Macro-time-restrictions).
+This type of check could be useful to make sure to highlight the cursor if it is moving or automatically detect inactivity if the cursor has not been moved for a while in combination with [duration modifiers](Macro-duration-modifiers).
