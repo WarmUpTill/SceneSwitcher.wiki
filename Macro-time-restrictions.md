@@ -1,0 +1,1 @@
+Page was moved to [Macro duration modifiers](Macro-duration-modifiers)
