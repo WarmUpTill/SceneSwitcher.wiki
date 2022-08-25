@@ -22,5 +22,6 @@
   * [Video condition](Video-condition)
   * [Audio action](Audio-action)
   * [Random action](Random-action)
+  * [Websockets](Websockets)
   * [Scene groups](Scene-groups)
   * [Troubleshooting](Troubleshooting)
