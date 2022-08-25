@@ -29,6 +29,7 @@ Currently supported condition types are:
 * Timer
 * [Video](Video-condition)
 * Virtual camera
+* Websocket
 * Window title
 
 Currently supported action types are:
@@ -37,6 +38,7 @@ Currently supported action types are:
 * File
 * Filter
 * Hotkey
+* Http
 * Macro
 * Media
 * Plugin state
@@ -60,6 +62,7 @@ Currently supported action types are:
 * Transition
 * Virtual camera
 * Wait
+* Websocket
 
 
 ## Macro tab overview
