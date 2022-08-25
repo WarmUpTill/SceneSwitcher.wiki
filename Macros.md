@@ -29,7 +29,7 @@ Currently supported condition types are:
 * Timer
 * [Video](Video-condition)
 * Virtual camera
-* Websocket
+* [Websocket](Websockets#websocket-condition)
 * Window title
 
 Currently supported action types are:
@@ -62,7 +62,7 @@ Currently supported action types are:
 * Transition
 * Virtual camera
 * Wait
-* Websocket
+* [Websocket](Websockets#websocket-action)
 
 
 ## Macro tab overview
