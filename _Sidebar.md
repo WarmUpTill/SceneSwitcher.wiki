@@ -25,3 +25,4 @@
   * [Websockets](Websockets)
   * [Scene groups](Scene-groups)
   * [Troubleshooting](Troubleshooting)
+  * [Saving and loading settings](Saving-and-loading-settings)
