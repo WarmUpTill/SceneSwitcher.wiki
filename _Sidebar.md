@@ -21,7 +21,7 @@
   * [Cursor condition](Cursor-condition)
   * [Video condition](Video-condition)
   * [Audio action](Audio-action)
-  * [Http action]Http-action)
+  * [Http action](Http-action)
   * [Random action](Random-action)
   * [Websockets](Websockets)
   * [Scene groups](Scene-groups)
