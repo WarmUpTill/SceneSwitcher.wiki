@@ -38,7 +38,7 @@ Currently supported action types are:
 * File
 * Filter
 * Hotkey
-* Http
+* [Http](Http-action)
 * Macro
 * Media
 * Plugin state
