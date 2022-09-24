@@ -11,6 +11,7 @@
   * [Split recording of stream into chunks](Automatically-split-recording-of-stream-into-chunks)
   * [Automatically switch scene if a game capture's target window no longer exists](Automatically-switch-scene-if-a-game-capture's-target-window-no-longer-exists)
   * [Switch scenes randomly](Switch-scenes-randomly)
+  * [Motion detection](Motion-detection)
 # Explanations
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
   * [Macros explained](Macros#what-are-macros)
