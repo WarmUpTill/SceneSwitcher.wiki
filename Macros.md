@@ -27,6 +27,7 @@ Currently supported condition types are:
 * Streaming
 * Studio mode
 * Timer
+* [Variable](Variables#variable-condition)
 * [Video](Video-condition)
 * Virtual camera
 * [Websocket](Websockets#websocket-condition)
@@ -60,6 +61,7 @@ Currently supported action types are:
 * System tray notification
 * Timer
 * Transition
+* [Variable](Variables#variable-action)
 * Virtual camera
 * Wait
 * [Websocket](Websockets#websocket-action)
