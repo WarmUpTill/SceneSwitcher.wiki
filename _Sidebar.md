@@ -24,6 +24,7 @@
   * [Audio action](Audio-action)
   * [Http action](Http-action)
   * [Random action](Random-action)
+  * [Variables](Variables)
   * [Websockets](Websockets)
   * [Scene groups](Scene-groups)
   * [Troubleshooting](Troubleshooting)
