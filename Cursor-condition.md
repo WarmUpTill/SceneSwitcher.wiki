@@ -1,4 +1,4 @@
-The "Cursor" macro condition allows you to perform actions based on if the cursor is in a specified screen area or is currently moving.   
+The "Cursor" [macro](Macros) condition allows you to perform actions based on if the cursor is in a specified screen area or is currently moving.   
 The type of check can be selected at (1).  
 
 ![SelectType](https://user-images.githubusercontent.com/19472752/163792966-da3dfce1-b775-4f91-9338-f8efbd8c7ee6.PNG)
