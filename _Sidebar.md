@@ -21,6 +21,7 @@
   * [Macro duration modifiers](Macro-duration-modifiers)
   * [Audio condition](Audio-condition)
   * [Cursor condition](Cursor-condition)
+  * [Media condition](Media-condition)
   * [Video condition](Video-condition)
   * [Audio action](Audio-action)
   * [Http action](Http-action)
