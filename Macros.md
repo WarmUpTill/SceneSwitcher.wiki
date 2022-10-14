@@ -12,7 +12,7 @@ Currently supported condition types are:
 * Hotkey
 * Idle detection
 * Macro
-* Media
+* [Media](Media-condition)
 * OBS statistics
 * OpenVR
 * Plugin state
