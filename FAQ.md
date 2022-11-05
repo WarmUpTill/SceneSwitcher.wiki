@@ -28,7 +28,7 @@
 
   ***
   Make sure the [plugin is started](Starting-and-stopping-the-plugin).  
-  Use [these visual guides](Troubleshooting#visual-indicators-of-macro-activity-and-status) to narrow down which part of your macros is not working as expected.
+  In case the plugin is active use these [visual guides](Troubleshooting#visual-indicators-of-macro-activity-and-status) to narrow down which part of your macros is not working as expected.
   ***
   
 </details>
