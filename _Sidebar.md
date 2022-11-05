@@ -1,4 +1,5 @@
 # [Home](Home)
+# [FAQ](FAQ)
 # Example guides
   * [Start other programs when starting OBS](Start-other-programs-when-starting-OBS)
   * [Automatically cycle through a list of scenes](Automatically-cycle-through-a-list-of-scenes)
