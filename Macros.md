@@ -16,7 +16,7 @@ Currently supported condition types are:
 * OBS statistics
 * OpenVR
 * Plugin state
-* Process
+* [Process](Process-condition)
 * Recording
 * Replay buffer
 * Scene
