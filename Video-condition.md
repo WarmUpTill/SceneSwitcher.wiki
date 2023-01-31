@@ -127,5 +127,5 @@ We will use hiding the production tab in Starcraft 2 whenever an a certain unit 
 
 ## Example (object detection)
 
-The scene switcher provides comes bundled with a few the OpenCV example models which can be used to detect faces. (E.g. "haarcascade_frontalface_alt.xml")  
+The scene switcher provides a few the OpenCV example models which can be used to detect faces. (E.g. "haarcascade_frontalface_alt.xml")  
 Thus you could use the object detection condition to automatically switch scenes if a video source contains a face.
