@@ -44,6 +44,7 @@ It supports checking if the variable ...
  * equals a given number.
  * is less / greater than a given number.
  * has changed.
+ * ...
 
 ## Variable action
 
@@ -55,6 +56,19 @@ It supports ...
  * appending to the value of a variable.
  * appending the value of another variable.
  * in-/ decrement the value of a given variable. (Assuming it is a valid number)
+ * ...
+
+## Using variables
+
+* Variables can be used in scene, scene item, and source selections of various actions and conditions.
+  
+  ![ExampleVar](https://user-images.githubusercontent.com/19472752/213017221-38777c61-8868-4928-aba5-ac960d18c8cb.PNG)
+
+* Variables can be used in the text fields of various conditions and actions:
+  
+  ![ExampleVar3](https://user-images.githubusercontent.com/19472752/213018816-370ed169-391e-4b40-8789-f0a2846b26c8.PNG)
+
+  The syntax to use variable in those text fields is `${variable name here}`.
 
 ## Example "Podcast"
 
