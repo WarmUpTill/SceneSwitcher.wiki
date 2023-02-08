@@ -25,6 +25,7 @@
   * [Date condition](Date-condition)
   * [Media condition](Media-condition)
   * [Process condition](Process-condition)
+  * [Scene item transform condition](Scene-item-transform-condition)
   * [Video condition](Video-condition)
   * [Audio action](Audio-action)
   * [Http action](Http-action)
