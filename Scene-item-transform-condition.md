@@ -19,4 +19,4 @@ To automatically switch to the corresponding portrait scene simply create a macr
 
 ![Portrait](https://user-images.githubusercontent.com/19472752/217617518-68aba284-7c46-4d18-967d-2b7da58e65f2.PNG)
 
-It uses the "Macro" condition type to reuse the inverse of the settings of the landscape macro.
+It uses the "Macro" condition type in combination with the "if not" logic type to represent the inverse of the settings of the landscape macro.
