@@ -44,6 +44,7 @@ Currently supported action types are:
 * Media
 * Plugin state
 * Profile
+* Projector
 * [Random](Random-action)
 * Recording
 * Replay buffer
