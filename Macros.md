@@ -21,7 +21,7 @@ Currently supported condition types are:
 * Replay buffer
 * Scene
 * Scene item order
-* Scene item transform
+* [Scene item transform](Scene-item-transform-condition)
 * Scene item visibility
 * Source
 * Streaming
