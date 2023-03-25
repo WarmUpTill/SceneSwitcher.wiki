@@ -44,7 +44,7 @@ It supports checking if the variable ...
  * equals a given number.
  * is less / greater than a given number.
  * has changed.
- * ...
+ * and more ...
 
 ## Variable action
 
@@ -56,7 +56,7 @@ It supports ...
  * appending to the value of a variable.
  * appending the value of another variable.
  * in-/ decrement the value of a given variable. (Assuming it is a valid number)
- * ...
+ * and more ...
 
 ## Using variables
 
@@ -69,6 +69,14 @@ It supports ...
   ![ExampleVar3](https://user-images.githubusercontent.com/19472752/213018816-370ed169-391e-4b40-8789-f0a2846b26c8.PNG)
 
   The syntax to use variable in those text fields is `${variable name here}`.
+
+* Variables can be used in most number based selections, e.g. duration or area selections.
+
+  ![DurationVariable](https://user-images.githubusercontent.com/19472752/227712395-f8c5530a-8d3a-417b-9043-a8eea9a5f251.PNG)
+
+  The default value will be 0.0 if a given variable is not a valid number.
+
+
 
 ## Example "Podcast"
 
