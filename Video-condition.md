@@ -1,6 +1,7 @@
 The "Video" macro condition allows you to trigger actions when a video source ...
 * is similar to a provided pattern or exactly matches it
 * contains certain objects
+* contains text matching a given pattern
 * has changed
 * has no output
 
@@ -111,6 +112,20 @@ Increasing the minimum size might increase the performance of the object detecti
 If you want to preview whether or not objects are successfully being detected you can press the "Show match" button. (5)  
 As the object detection can be very resource intensive it might be worth considering to decrease the frequency at which the condition is checked. (6)  
 Limiting the area which is to be check can also drastically improve the performance of this condition type.  
+
+### Contains text
+
+![OCRExample](https://user-images.githubusercontent.com/19472752/229368769-07c652c1-ec73-4494-a741-3bd8cca4d72e.PNG)
+
+An essential aspect of the process is to select the appropriate text color that allows for differentiation between the text and the background.  Typically, the text's color is the optimal choice, but it may not always be the case.  
+
+Choosing the correct text type selection is also crucial, and the descriptions of the available options should hopefully be self-explanatory.  
+
+Moreover, detecting larger texts will in general be easier than smaller ones.  
+
+It is noteworthy that the text detection model was trained using the English language. Therefore, for example, if you aim to detect French words, the model may encounter difficulties. Nonetheless, you can replace the model under obs-studio\data\obs-plugins\advanced-scene-switcher\res\ocr with the relevant one for a particular language, but keeping the eng.traineddata name. You can find the model data for other languages here:  https://github.com/tesseract-ocr/tessdata.
+
+Improving the outcomes could be possible by restricting the search area to the relevant parts of the video source.  
 
 ## Example (output has changed)
 Have a look at the [motion detection example](Motion-detection) for a possible use case for the "has changed" check type.
