@@ -1,6 +1,7 @@
 # [Home](Home)
 # [FAQ](FAQ)
 # Example guides
+  * [Set up a hotkey to start and stop recording with a fade from and to black](Set-up-hotkey-to-start-and-stop-recording-with-fade-from-and-to-black)
   * [Start other programs when starting OBS](Start-other-programs-when-starting-OBS)
   * [Automatically cycle through a list of scenes](Automatically-cycle-through-a-list-of-scenes)
   * [Toggle visibility of scene items on a timer](Toggle-visibility-of-scene-items-on-a-timer)
