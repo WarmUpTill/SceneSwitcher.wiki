@@ -24,7 +24,7 @@ To track down issues you can consider [pausing macros](Pausing-macros) one by on
 You can also enable a much more verbose log on the General tab.  
 Its output will be indicating the state of each condition and which actions are performed.  
 
-![Verbose](https://user-images.githubusercontent.com/19472752/161399974-0f73cdbf-0f50-4e42-9335-d5adfb084b0f.PNG)
+![Verbose](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/adee59e2-71b9-4cd9-9c36-b16984a38fd6)
 
 But please keep in mind that these logs can grow pretty fast, so it is not recommended to leave the setting turned on all the time.  
 In some older versions of OBS the built in log viewer might not be able to handle the logging load.
