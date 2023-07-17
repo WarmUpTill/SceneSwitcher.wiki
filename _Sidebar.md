@@ -16,6 +16,7 @@
   * [Motion detection](Motion-detection)
   * [Audio based scene switching in podcast setting](Variables#example-podcast)
   * [Switching scenes based on portrait or landscape mode resolution of a window capture source](Scene-item-transform-condition#example-switching-scenes-based-on-portrait-or-landscape-mode-resolution-of-a-window-capture-source)
+  * [Switching scenes for Aitum Vertical plugin](Switching-scenes-for-Aitum-Vertical-plugin)
 # Explanations
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
   * [Macros explained](Macros#what-are-macros)
