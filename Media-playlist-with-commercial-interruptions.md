@@ -1,7 +1,7 @@
 The goal of this guide is to show how to regularly schedule commercial while playing a media playlist but without interrupting the individual playlist items.
 
-It is assumed that you have configured a VLC source, which contains the playlist, with settings similar to this one:
-![](https://i.imgur.com/oFIaC11.png)
+It is assumed that you have configured a VLC source, which contains the playlist, with settings similar to this one:  
+![](https://i.imgur.com/oFIaC11.png)  
 
 The important part is the "Pause if not visible, unpause when visible" so that the playback does not restart when switching away and back to the scene containing the VLC source.
 
