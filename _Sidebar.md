@@ -18,6 +18,8 @@
   * [Switching scenes based on portrait or landscape mode resolution of a window capture source](Scene-item-transform-condition#example-switching-scenes-based-on-portrait-or-landscape-mode-resolution-of-a-window-capture-source)
   * [Switching scenes for Aitum Vertical plugin](Switching-scenes-for-Aitum-Vertical-plugin)
   * [Crossfading audio during scene changes](https://www.youtube.com/watch?v=JNZNzdsmIN4)
+  * [Re-shuffle VLC source](https://www.youtube.com/watch?v=jV7e_FjmrM0)
+
 # Explanations
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
   * [Macros explained](Macros#what-are-macros)
