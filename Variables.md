@@ -80,7 +80,7 @@ It supports ...
 
 ## Example "Podcast"
 
-The following example is intended to showcase how to set up [macros](Macros#what-are-macros) to automatically switch scenes in a podcast setting, with scenes focusing on a single person in case only single person is speaking and a scene in case multiple people are speaking at the same time.
+The following example is intended to showcase how to set up [macros](Macros#what-are-macros) to automatically switch scenes in a podcast setting, with scenes focusing on a single person in case only single person is speaking and a separate scene in case multiple people are speaking at the same time.
 
 The example will use the Variable "Next Scene" to indicate which scene the advanced scene switcher will switch to at the end of the check interval.  
 
