@@ -19,6 +19,7 @@
   * [Switching scenes for Aitum Vertical plugin](Switching-scenes-for-Aitum-Vertical-plugin)
   * [Crossfading audio during scene changes](https://www.youtube.com/watch?v=JNZNzdsmIN4)
   * [Re-shuffle VLC source](https://www.youtube.com/watch?v=jV7e_FjmrM0)
+  * [Using MIDI devices](https://www.youtube.com/watch?v=kUNxEItiCG0&t=1098s)
 
 # Explanations
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
