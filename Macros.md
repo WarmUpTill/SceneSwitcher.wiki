@@ -11,22 +11,27 @@ Currently supported condition types are:
 * Filter
 * Hotkey
 * Idle detection
+* MIDI
 * Macro
 * [Media](Media-condition)
 * OBS statistics
 * OpenVR
 * Plugin state
 * [Process](Process-condition)
+* Profile
 * Recording
 * Replay buffer
+* Run
 * Scene
 * Scene item order
 * [Scene item transform](Scene-item-transform-condition)
 * Scene item visibility
+* Slide Show
 * Source
 * Streaming
 * Studio mode
 * Timer
+* Transition
 * [Variable](Variables#variable-condition)
 * [Video](Video-condition)
 * Virtual camera
@@ -38,17 +43,21 @@ Currently supported action types are:
 * [Audio](Audio-action)
 * File
 * Filter
-* Hotkey
 * [Http](Http-action)
+* Hotkey
+* MIDI
 * Macro
 * Media
+* Open Sound Control
 * Plugin state
 * Profile
 * Projector
 * [Random](Random-action)
 * Recording
 * Replay buffer
+* Run
 * Scene collection
+* Scene item lock
 * Scene item order
 * Scene item transform
 * Scene item visibility
@@ -56,8 +65,7 @@ Currently supported action types are:
 * Sequence
 * Source
 * Streaming
-* Swap scene in Studio mode
-* Switch preview scene in Studio mode
+* Studio mode
 * Switch scene
 * System tray notification
 * Timer
