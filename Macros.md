@@ -9,7 +9,7 @@ Currently supported condition types are:
 * [Date and time](Date-condition)
 * File
 * Filter
-* Hotkey
+* [Hotkey](Hotkey#hotkey-condition)
 * Idle detection
 * MIDI
 * Macro
@@ -44,7 +44,7 @@ Currently supported action types are:
 * File
 * Filter
 * [Http](Http-action)
-* Hotkey
+* [Hotkey](Hotkey#hotkey-action)
 * MIDI
 * Macro
 * Media
