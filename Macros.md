@@ -26,7 +26,7 @@ Currently supported condition types are:
 * Scene item order
 * [Scene item transform](Scene-item-transform-condition)
 * Scene item visibility
-* Slide Show
+* [Slide Show](Slide-Show-condition)
 * Source
 * Streaming
 * Studio mode
