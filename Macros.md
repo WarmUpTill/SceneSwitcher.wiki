@@ -25,7 +25,7 @@ Currently supported condition types are:
 * Scene
 * Scene item order
 * [Scene item transform](Scene-item-transform-condition)
-* Scene item visibility
+* [Scene item visibility](Scene-item-visibility#scene-item-visibility-condition)
 * [Slide Show](Slide-Show-condition)
 * Source
 * Streaming
@@ -60,7 +60,7 @@ Currently supported action types are:
 * Scene item lock
 * Scene item order
 * Scene item transform
-* Scene item visibility
+* [Scene item visibility](Scene-item-visibility#scene-item-visibility-action)
 * Screenshot
 * Sequence
 * Source
