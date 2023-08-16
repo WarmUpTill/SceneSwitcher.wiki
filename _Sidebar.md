@@ -34,7 +34,7 @@
   * [Media condition](Media-condition)
   * [Process condition](Process-condition)
   * [Scene item transform condition](Scene-item-transform-condition)
-  * [Slide Show](Slide-Show-condition)
+  * [Slide Show condition](Slide-Show-condition)
   * [Video condition](Video-condition)
   * [Audio action](Audio-action)
   * [Http action](Http-action)
