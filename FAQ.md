@@ -42,3 +42,12 @@
   ***
   
 </details>
+
+<details>
+  <summary>Where do I report issues, bugs, or feature requests?</summary>
+
+  ***
+  You can report them on [GitHub](https://github.com/WarmUpTill/SceneSwitcher/issues/new/choose) or in the [OBS forums](https://obsproject.com/forum/threads/advanced-scene-switcher.48264/).
+  ***
+  
+</details>
