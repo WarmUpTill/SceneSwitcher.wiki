@@ -41,6 +41,7 @@
   * [Http action](Http-action)
   * [Hotkey action](Hotkey#hotkey-action)
   * [Random action](Random-action)
+  * [Scene item visibility](Scene-item-visibility)
   * [Variables](Variables)
   * [Websockets](Websockets)
   * [Scene groups](Scene-groups)
