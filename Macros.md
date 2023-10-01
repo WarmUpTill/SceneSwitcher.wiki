@@ -62,7 +62,7 @@ Currently supported action types are:
 * Scene item transform
 * [Scene item visibility](Scene-item-visibility#scene-item-visibility-action)
 * Screenshot
-* Sequence
+* [Sequence](Sequence-action)
 * Source
 * Streaming
 * Studio mode
