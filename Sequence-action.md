@@ -8,4 +8,4 @@ By default the sequence action will continue with the first macro in the list on
 If you want to instead continue to run the last macro in the list you can uncheck the checkbox at (3).  
 The macro which will be executed next will be displayed at (4).  
 
-
+An example use case can be found [here](Automatically-cycle-through-a-list-of-scenes#multiple-macros-sequence-action).
