@@ -22,7 +22,7 @@
   * [Using MIDI devices](https://www.youtube.com/watch?v=kUNxEItiCG0&t=1098s)
 
 # Explanations
-  * [General tab overview](General tab overview)
+  * [General tab overview](General-tab-overview)
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
   * [Macros explained](Macros#what-are-macros)
   * [Creating a macro](Macros#creating-a-new-macro)
