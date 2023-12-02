@@ -29,6 +29,7 @@ You will also find the important hint here (5) that any [hotkeys](Hotkey#hotkey-
 ## General behavior
 
 This section allows you to control if verbose logging should be enabled at (1), which might be helpful when [diagnosing issues](Troubleshooting).  
+Having this option enabled will however massively increase the size of the log files produced by OBS.  
 
 You can enable saving and of the window position and size at (2) in case you always want the settings window to be opened up in the same location instead of wherever the OBS window is located at.  
 
