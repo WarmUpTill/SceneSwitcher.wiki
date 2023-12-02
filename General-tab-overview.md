@@ -1,12 +1,12 @@
 ## Section list
 
 The General tab has the following sections:  
-* Status
-* General behavior
-* Save / load settings
-* Match behavior
-* Transitions
-* Priority
+* [Status](General-tab-overview#Status)
+* [General behavior](General-tab-overview#General-behavior)
+* [Save / load settings](General-tab-overview#save--load-settings)
+* [Match behavior](General-tab-overview#Match-behavior)
+* [Transitions](General-tab-overview#Transitions)
+* [Priority](General-tab-overview#Priority)
 
 Each of those will be described in more detail below.  
 Screenshots are attached showing their default values.  
