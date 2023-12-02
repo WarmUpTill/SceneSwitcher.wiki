@@ -19,7 +19,7 @@ This section allows you to control how often the scene switcher performs its con
 This will enable you to tweak how responsive the plugin is to changes and how many system resources it is using.  
 A lower duration will result in more frequent checks and the plugin being more responsive, but also higher system resource usage.  
 
-The current status of the plugin is displayed at (2) and can be controlled at (3).  
+The current status of the plugin is displayed at (2) and can be [controlled](Starting-and-stopping-the-plugin) at (3).  
 Alternatively you can also open up the "Advanced Scene Switcher" dock widget to do the same.  
 
 (4) will let you control under which circumstances the plugin is started automatically.  
