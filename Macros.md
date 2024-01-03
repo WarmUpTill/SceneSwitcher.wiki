@@ -32,6 +32,7 @@ Currently supported condition types are:
 * Studio mode
 * Timer
 * Transition
+* Twitch
 * [Variable](Variables#variable-condition)
 * [Video](Video-condition)
 * Virtual camera
@@ -70,6 +71,7 @@ Currently supported action types are:
 * System tray notification
 * Timer
 * Transition
+* Twitch
 * [Variable](Variables#variable-action)
 * Virtual camera
 * Wait
