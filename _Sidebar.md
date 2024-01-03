@@ -20,6 +20,7 @@
   * [Crossfading audio during scene changes](https://www.youtube.com/watch?v=JNZNzdsmIN4)
   * [Re-shuffle VLC source](https://www.youtube.com/watch?v=jV7e_FjmrM0)
   * [Using MIDI devices](https://www.youtube.com/watch?v=kUNxEItiCG0&t=1098s)
+  * [Twitch Category Changer](Twitch-Category-Changer)
 
 # Explanations
   * [General tab overview](General-tab-overview)
