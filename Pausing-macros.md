@@ -23,4 +23,5 @@ The macro action "Macro" can be used to pause or unpause other macros or even th
 
 ### How to enable registering of pause hotkeys for a given macro / new macros
 
-![PauseHotkey](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/ad92a462-bb49-47a4-a6f8-aa88ae9d32c9)
+The video below shows how to access the macro settings to enable the registering of hotkeys and how to use them:  
+![PauseHotkey](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/c7df05dd-de7d-4c32-a4bf-1ff9370bf576)
