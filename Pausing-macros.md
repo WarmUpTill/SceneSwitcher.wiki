@@ -20,3 +20,7 @@ The keys can be bound in OBS' settings menu.
 ### Use the action "Macro" to pause macros
 The macro action "Macro" can be used to pause or unpause other macros or even the currently running macro.  
 ![PauseAction](https://user-images.githubusercontent.com/19472752/158070240-40d47ed7-d0e1-49a7-8dfe-833fd4eaabce.PNG)  
+
+### How to enable registering of pause hotkeys for a given macro / new macros
+
+![PauseHotkey](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/ad92a462-bb49-47a4-a6f8-aa88ae9d32c9)
