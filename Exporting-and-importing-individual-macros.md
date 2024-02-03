@@ -22,4 +22,4 @@ In case a name conflict with an already existing macro comes up you will be aske
 
 ## Limitations
 
-If an imported macro is referencing scenes, sources, transitions, variables, or similar items, which do not exist in the scene collection, this information will be lost upon import. So, for example, an action switching scenes might no longer have a transition type selected if the particular transition type does not exist in the scene collection into which the macro was imported.
+If an imported macro is referencing scenes, sources, transitions, or similar items, which do not exist in the scene collection, this information will be lost upon import. So, for example, an action switching scenes might no longer have a transition type selected if the particular transition type does not exist in the scene collection into which the macro was imported.
