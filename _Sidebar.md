@@ -21,6 +21,7 @@
   * [Split recording of stream into chunks](Automatically-split-recording-of-stream-into-chunks)
   * [Switching scenes for Aitum Vertical plugin](Switching-scenes-for-Aitum-Vertical-plugin)
   * [Using MIDI devices](https://www.youtube.com/watch?v=kUNxEItiCG0&t=1098s)
+  * [Change capture window of Window Capture source](Change-capture-window-of-Window-Capture-source)
 
 # Explanations
   * [General tab overview](General-tab-overview)
