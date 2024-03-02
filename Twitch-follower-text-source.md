@@ -1,7 +1,6 @@
 This example will provide you with macros which set the text displayed by a text source to the most recent Twitch follower name and show this source for 5 seconds. 
 
-![grafik](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/ffc1e8d9-11f3-4a20-a79c-2e252962cbb4)
-
+![grafik](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/a8cf4415-76c3-483d-a481-ff873a4033de)
 
 ![grafik](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/7330de90-c158-45cf-9bbd-23ef2352f777)
 
