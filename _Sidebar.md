@@ -3,6 +3,7 @@
 # Example guides
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
   * [Twitch Category Changer](Twitch-Category-Changer)
+  * [Show text source with latest Twitch follower](Show-text-source-with-latest-Twitch-follower)
   * [Detect elements on screen and hide them automatically](Activate-overlay-to-hide-parts-of-the-screen)
   * [Motion detection](Motion-detection)
   * [Start other programs when starting OBS](Start-other-programs-when-starting-OBS)
