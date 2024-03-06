@@ -4,6 +4,52 @@ This example will provide you with macros which set the text displayed by a text
 
 ![grafik](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/7330de90-c158-45cf-9bbd-23ef2352f777)
 
+## Explanations
+
+### How can Queues be created:
+
+Creating them is quite simple.
+First create a Queue action or condition and select "add new queue":
+
+![CreateQueue](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/aa0d1b52-725a-4654-a786-0ef0f2e8f0d3)
+
+### Why is a queue needed:
+
+Assume you have configured a macro which shows the user name of new follower you received on Twitch in text source, which looks similar to this macro:
+
+![1709760571542](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/bdea8381-a912-40f7-bc72-e2573f4e1b17)
+
+
+This first grabs the Twitch follower user name and puts into the variable "Follower", then modifies the text source settings using this new variable, then shows the source for 5 seconds, and finally hides it again.
+
+This example macro has the problem that no other macro will be run while those "long" waits are performed.
+
+You might think that you can simply enable the option to "Run the macro in parallel to other macros", but this will only help in certain cases.
+It works fine, when you only receive a single follower at most every five seconds.
+You will run into issues, however, if you receive multiple followers within one 5 second span.
+
+Here the first follower triggers the macro to be run and while it is running the second follower event is received.
+As the macro is already running the actions will not be executed.
+
+### How to resolve the issue using queues:
+
+To resolve this problem you can instead add those actions to a queue and slightly rework the macro / split it into two macros.
+
+First the macro which does the bulk of the "work".
+Meaning it modifies the text source's settings and shows it for the specified amount of time:
+
+![309479013-a8cf4415-76c3-483d-a481-ff873a4033de](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/05a9a52e-651b-4449-91f6-dbcc6ea2a7dd)
+
+(Note that it does not have any conditions - it will be used to as the collection of actions to add to the queue)
+
+Second a macro which grabs the Twitch follower name and assigns it to the "Follower" variable and then add the previously created macro to the queue.
+
+![309478832-7330de90-c158-45cf-9bbd-23ef2352f777](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/1a32c718-aa03-45fe-af62-21c608676926)
+
+(The variable will be resolved when the action is added to the queue - unless configured differently in the queue settings)
+
+## Import the example
+
 If you want to [import ](https://github.com/WarmUpTill/SceneSwitcher/wiki/Exporting-and-importing-individual-macros)the example you can use this code to do so:
 Code:
 
