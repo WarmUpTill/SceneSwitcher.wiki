@@ -132,3 +132,21 @@ However we have to select the scene we want to switch to (1) the transition type
 ![](https://obsproject.com/forum/attachments/switchscenesettings-png.75841/)
 
 The macro is now set up and will be active if the [plugin is running](Starting-and-stopping-the-plugin).
+
+## In which order are macros executed?
+
+The macros are executed from the top to the bottom of the macro list.  
+So assuming you have the following macros set up and all their conditions are met ...
+
+![image](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/cabc4e33-802e-4063-a802-79d88ced24a5)
+
+... first the actions of `Macro 1` would be executed, followed by `Macro 2`, and finally `Macro 3`.
+
+## In which order are macro conditions evaluated?</summary>
+
+The conditions are checked from the top to the bottom.  
+So assuming you have the following conditions set up in a given macro ...
+
+![1710329364264](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/d6dc77bd-dfdc-4fc7-8670-5d358ffa5325)  
+
+... they would be evaluated as `(((Scene) or File) and Audio)`.
