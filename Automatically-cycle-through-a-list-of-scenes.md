@@ -1,7 +1,7 @@
 ## Single macro
 To automatically cycle through a list of scenes you can set up a macro similar to this one:
 
-![](https://i.imgur.com/gqcctOs.png)
+![Capture](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/0cc23e2e-ae61-4fff-aec5-60fcbb556b1c)
 
 1. The condition "Advanced scene switcher is running" is used as it is always true as long as the plugin is running and thus will make sure our automated scene switches always take place.
 2. The first action to be added to our macro is the first scene in the sequence we want to switch to.
@@ -13,10 +13,9 @@ In this example a duration of 5 seconds is used.
 Repeat steps 3 and 4 for each scene and delay you wish to add to your sequence.
 5. Make sure to end your action list with a "Wait" action as otherwise the sequence will immediately start switching back to the first scene in your sequence once the last scene is reached.
 6. If you have other macros which you do not want to block with your continuously running scene sequence make sure to check "Run macro in parallel to other macros".
-7. If you should want to stop your automated scene switch from running you can pause the macro by unchecking the box next to the macros name.
-(This can also be done via hotkey - check the OBS settings window to configure a corresponding key binding)
-
-This approach is probably the most intuitive to set up.  
+7. Make sure to uncheck "perform action only on condition change" as you want to run this sequence continuously.
+8. If you should want to stop your automated scene switch from running you can pause the macro by unchecking the box next to the macros name.
+This can also be done via hotkey if the corresponding option is enabled for a given macro - a key bind can be configured in the OBS settings.
 
 ## Multiple macros (Scene condition)
 
