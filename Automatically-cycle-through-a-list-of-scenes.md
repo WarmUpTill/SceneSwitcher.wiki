@@ -15,7 +15,7 @@ Repeat steps 3 and 4 for each scene and delay you wish to add to your sequence.
 6. If you have other macros which you do not want to block with your continuously running scene sequence make sure to check "Run macro in parallel to other macros".
 7. Make sure to uncheck "perform action only on condition change" as you want to run this sequence continuously.
 8. If you should want to stop your automated scene switch from running you can pause the macro by unchecking the box next to the macros name.
-This can also be done via hotkey if the corresponding option is enabled for a given macro - a key bind can be configured in the OBS settings.
+This can also be done via hotkey if the corresponding [option](https://github.com/WarmUpTill/SceneSwitcher/wiki/Macros#additional-macro-settings) is enabled for a given macro - a key bind can be configured in the OBS settings.
 
 ## Multiple macros (Scene condition)
 
