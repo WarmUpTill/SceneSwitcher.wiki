@@ -133,6 +133,13 @@ However we have to select the scene we want to switch to (1) the transition type
 
 The macro is now set up and will be active if the [plugin is running](Starting-and-stopping-the-plugin).
 
+## Additional macro settings
+
+Additional macro settings can be found under the gear icon in the top right of the macro tab.
+
+![MacroSettings](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/d4afd675-5e30-4fea-b7e1-8563e3b64025)
+
+
 ## In which order are macros executed?
 
 The macros are executed from the top to the bottom of the macro list.  
