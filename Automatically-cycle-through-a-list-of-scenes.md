@@ -5,11 +5,11 @@ To automatically cycle through a list of scenes you can set up a macro similar t
 
 1. The condition "Advanced scene switcher is running" is used as it is always true as long as the plugin is running and thus will make sure our automated scene switches always take place.
 2. The first action to be added to our macro is the first scene in the sequence we want to switch to.
-In the above example this is the scene "test1".
+In the above example this is the scene "Scene 1".
 If you want to wait before continuing with the next actions until the scene transition is complete make sure to check "Wait until transition to target scene is complete".
 3. Next we add a delay before switching to the next scene in the sequence by inserting a "Wait" action.
 In this example a duration of 5 seconds is used.
-4. Now another action to switch scenes - this time to scene "test2" - can be added.
+4. Now another action to switch scenes - this time to scene "Scene 2" - can be added.
 Repeat steps 3 and 4 for each scene and delay you wish to add to your sequence.
 5. Make sure to end your action list with a "Wait" action as otherwise the sequence will immediately start switching back to the first scene in your sequence once the last scene is reached.
 6. If you have other macros which you do not want to block with your continuously running scene sequence make sure to check "Run macro in parallel to other macros".
