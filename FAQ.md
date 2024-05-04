@@ -38,7 +38,7 @@
   <summary>What is a macro and how do I create one?</summary>
 
   ***
-  Have a look at this [wiki entry](Macro) for an explanation [what macros are](Macros#what-are-macros) and an example [how to create a macro](Macros#macro-tab-overview).
+  Have a look at this [wiki entry](Macros) for an explanation [what macros are](Macros#what-are-macros) and an example [how to create a macro](Macros#macro-tab-overview).
   ***
   
 </details>
