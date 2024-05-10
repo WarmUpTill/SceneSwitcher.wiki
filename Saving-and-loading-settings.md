@@ -22,4 +22,11 @@ You can import settings by clicking the "Import" button (2) in the "Save / load 
 
 ## Automatic backups
 
-The plugin automatically creates backups of teh
+The plugin automatically creates backups of the settings:
+* A backup will be performed for the scene collection that is active when OBS is closed.
+* One backup will be kept for each combination of scene collection name and plugin version.
+
+The backups are stored in the `plugin-config/advanced-scene-switcher` directory.  
+The exact location can vary based on your OS and OBS configuration.  
+For example, on Windows you might find the backups under:  
+`C:\Users\<Your Username Here>\AppData\Roaming\obs-studio\plugin_config\advanced-scene-switcher`
