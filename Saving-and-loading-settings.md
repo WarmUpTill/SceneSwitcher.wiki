@@ -19,3 +19,7 @@ The resulting file contains all your advanced scene switcher settings of the cur
 You can import settings by clicking the "Import" button (2) in the "Save / load settings" section of the General tab.
 
 ![SaveLoad](https://user-images.githubusercontent.com/19472752/188225094-227806e4-1238-4f7e-aef6-b42b6ca3826e.PNG)
+
+## Automatic backups
+
+The plugin automatically creates backups of teh
