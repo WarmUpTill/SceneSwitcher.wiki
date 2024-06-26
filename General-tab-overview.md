@@ -28,7 +28,7 @@ You will also find the important hint here (5) that any [hotkeys](Hotkey#hotkey-
 
 ## General behavior
 
-This section allows you to control if verbose logging should be enabled at (1), which might be helpful when [diagnosing issues](Troubleshooting).  
+This section allows you to control if more verbose logging should be enabled at (1), which might be helpful when [diagnosing issues](Troubleshooting).  
 Having this option enabled will however massively increase the size of the log files produced by OBS.  
 
 You can enable saving and of the window position and size at (2) in case you always want the settings window to be opened up in the same location instead of wherever the OBS window is located at.  
@@ -48,7 +48,7 @@ Unticking the checkbox at (7) will show the outdated tabs.
 It is highly discouraged to work with those tabs as development for them has stopped and they will be removed at some point in the future.  
 All of their functionality can be represented via macros.  
 
-![GeneralTabGeneral](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/04899db1-232a-474f-9f3d-90e40c7ded59)
+![GeneralBehavior](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/20f4547d-43f1-4e9e-a57c-08a32b746227)
 
 ## Save / load settings
 
