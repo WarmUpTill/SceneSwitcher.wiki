@@ -1,14 +1,10 @@
 The status of the plugin can be controlled via the main settings window.
 To open it click Tools -> Advanced Scene Switcher.  
-![](https://obsproject.com/forum/attachments/openplugin-png.75834/)  
-Now General tab will open up and you start and stop the plugin by pressing the corresponding button.  
-![](https://obsproject.com/forum/attachments/startplugin-png.75835/)  
+Then switch to the General tab to start or stop the plugin.  
+Alternatively you can also use a dock widget to control the scene switcher via View -> Docks -> Advanced Scene Switcher.  
+
+![StartStop](https://github.com/user-attachments/assets/a43f3476-9780-45e0-8091-7262579bd0cd)
 
 ***
 
-You can also add a dock to control the scene switcher via View -> Docks -> Advanced Scene Switcher.  
-![](https://i.imgur.com/lzZimAL.png)
-***
-
-Configuring hotkeys to control the scene switcher can be done in OBS' hotkey settings menu.  
-![](https://obsproject.com/forum/attachments/hotkeys-png.66898/)
+Hotkeys to control the plugin can be configured in the OBS hotkey settings menu.
