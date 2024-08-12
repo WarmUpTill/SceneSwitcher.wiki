@@ -270,9 +270,7 @@ You only have to emit it.
 
 ### Example
 ```
-def advss_register_condition_type(
-    name, callback, get_properties, default_settings
-):
+def advss_register_condition_type(name, callback, get_properties, default_settings):
     proc_handler = obs.obs_get_proc_handler()
     data = obs.calldata_create()
 
@@ -297,7 +295,7 @@ def advss_register_condition_type(
             settings = obs.obs_data_create_from_json(
                 obs.calldata_string(data, "settings")
             )
-            
+
             callback_result = callback(settings)
 
             reply_data = obs.calldata_create()
