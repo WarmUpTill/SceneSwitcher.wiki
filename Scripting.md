@@ -82,7 +82,7 @@ As you can see the frequency at which this condition returns true depends on the
 
 Registering an action would be identical to the example above, but instead of passing a function which returns a boolean value to `advss_register_condition`, you would pass a function performing your desired actions to `advss_register_action`.  
 
-The boilerplate code mentioned above can be found here. (TODO)
+The boilerplate code mentioned above can be found [here](https://github.com/WarmUpTill/SceneSwitcher/blob/master/scripting/examples.py#L115-L305).  
 Usually you can just copy it directly into your script without any modifications.
 
 # Detailed API description
