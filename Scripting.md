@@ -258,6 +258,165 @@ def script_unload():
 # Omitted on this wiki page for brevity!
 ```
 
+## Open Sound Control server condition
+
+The following example will add a condition which will allow you to receive OSC messages.  
+As the process is very similar to the examples above the descriptions will be a bit more limited in detail.  
+
+This example assumes you have install the python-osc python package:  
+`pip3 install python-osc`  
+
+### What it looks like
+
+The OSC server details can be configured in the scripts menu and the message to look for can be configured in each condition instance.    
+
+![OSC](https://github.com/user-attachments/assets/4b934cdd-78b1-4f3f-865e-9a1b87ef0309)
+
+Note that this is only a very simple example which probably does not cover all edge cases required for this condition type to be useful.  
+
+### The code
+
+```
+import obspython as obs
+import threading  # Required by advss helpers
+
+
+from pythonosc.dispatcher import Dispatcher
+from pythonosc import osc_server
+
+condition_name = "Open Sound Control"
+server = None
+ip = None
+port = None
+received_messages = []
+
+
+###############################################################################
+# OSC server helper functions
+###############################################################################
+
+
+def append_message(addr, message, *args):
+    global received_messages
+    print(f"received message! {message}")
+    received_messages.append(message)
+
+
+def start_server():
+    global server, ip, port
+    if ip is None or port is None:
+        return
+    dispatcher = Dispatcher()
+    dispatcher.map("/testing", append_message)
+
+    server = osc_server.ThreadingOSCUDPServer((ip, port), dispatcher)
+    server_thread = threading.Thread(target=server.serve_forever)
+    server_thread.start()
+
+
+def stop_server():
+    global received_messages
+    if server is not None:
+        server.shutdown()
+    received_messages.clear()
+
+
+def restart_server():
+    stop_server()
+    start_server()
+
+
+###############################################################################
+# Macro condition functions
+###############################################################################
+
+
+def check_condition(data):
+    global received_messages
+    expected_message = obs.obs_data_get_string(data, "value")
+    return_value = False
+    print(received_messages)
+    for message in received_messages:
+        if message == expected_message:
+            return_value = True
+    received_messages.clear()
+    return return_value 
+
+
+def get_condition_properties():
+    props = obs.obs_properties_create()
+    obs.obs_properties_add_text(props, "value", "Expected Value:", obs.OBS_TEXT_DEFAULT)
+    return props
+
+
+def get_condition_defaults():
+    default_settings = obs.obs_data_create()
+    obs.obs_data_set_default_string(
+        default_settings, "value", "Your expected value here!"
+    )
+    return default_settings
+
+
+###############################################################################
+# Script settings and description
+###############################################################################
+
+
+def script_description():
+    return (
+        f'Adds the macro condition "{condition_name}" for the advanced scene switcher'
+    )
+
+
+def script_update(settings):
+    global ip, port
+    ip = obs.obs_data_get_string(settings, "ip")
+    port = obs.obs_data_get_int(settings, "port")
+
+
+def script_defaults(settings):
+    obs.obs_data_set_default_string(settings, "ip", "127.0.0.1")
+    obs.obs_data_set_default_int(settings, "port", 5005)
+
+
+def restart_pressed(props, prop):
+    restart_server()
+
+
+def script_properties():
+    props = obs.obs_properties_create()
+    obs.obs_properties_add_text(props, "ip", "IP Address", obs.OBS_TEXT_DEFAULT)
+    obs.obs_properties_add_int(props, "port", "Port", 0, 65535, 1)
+    obs.obs_properties_add_button(props, "button", "Restart OSC server", restart_pressed)
+    return props
+
+
+###############################################################################
+# Main script entry point
+###############################################################################
+
+
+def script_load(settings):
+    global condition_name
+    advss_register_condition(
+        condition_name,
+        check_condition,
+        get_condition_properties,
+        get_condition_defaults(),
+    )
+    start_server()
+
+def script_unload():
+    global condition_name
+    advss_deregister_condition(condition_name)
+
+
+###############################################################################
+
+# Advanced Scene Switcher helper functions below:
+# Omitted on this wiki page for brevity!
+```
+
 # General remarks
 
 Note that if you should choose to unload the scripts, which define custom macro segments, while custom macro segments are still in use, the plugin will no longer be able to query settings of those custom macro segments.  
