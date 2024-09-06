@@ -48,6 +48,7 @@
   * [Random action](Random-action)
   * [Scene item visibility](Scene-item-visibility)
   * [Sequence action](Sequence-action)
+  * [Action Queue example](Show-text-source-with-latest-Twitch-follower)
   * [Variables](Variables)
   * [Websockets](Websockets)
   * [Scripting](Scripting)
