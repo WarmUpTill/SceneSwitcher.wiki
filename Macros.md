@@ -1,85 +1,93 @@
 ## What are macros?
-Macros allow you to perform an arbitrary amount of actions if a set of conditions is met.  
-Macros will only be checked and executed if the plugin is running.  
-See [here](Starting-and-stopping-the-plugin) how to start and stop the plugin.
+Macros allow you to perform a list of actions when a given set of conditions is met:  
 
-Currently supported condition types are:
-* [Audio](Audio-condition)
-* [Cursor position](Cursor-condition)
-* [Date and time](Date-condition)
-* File
-* Filter
-* [Hotkey](Hotkey#hotkey-condition)
-* Idle detection
-* MIDI
-* Macro
-* [Media](Media-condition)
-* OBS statistics
-* OpenVR
-* Plugin state
-* [Process](Process-condition)
-* Profile
-* Recording
-* Replay buffer
-* Run
-* Scene
-* Scene item order
-* [Scene item transform](Scene-item-transform-condition)
-* [Scene item visibility](Scene-item-visibility#scene-item-visibility-condition)
-* [Slide Show](Slide-Show-condition)
-* Source
-* Streaming
-* Studio mode
-* Timer
-* Transition
-* Twitch
-* [Variable](Variables#variable-condition)
-* [Video](Video-condition)
-* Virtual camera
-* [Websocket](Websockets#websocket-condition)
-* Window title
+![](https://github.com/user-attachments/assets/ffab9198-970c-4a64-892d-d6e81533b874)
 
-Currently supported action types are:
+The plugin supports various types of conditions and actions:  
 
-* [Audio](Audio-action)
-* File
-* Filter
-* [Http](Http-action)
-* [Hotkey](Hotkey#hotkey-action)
-* MIDI
-* Macro
-* Media
-* Open Sound Control
-* Plugin state
-* Profile
-* Projector
-* [Random](Random-action)
-* Recording
-* Replay buffer
-* Run
-* Scene collection
-* Scene item lock
-* Scene item order
-* Scene item transform
-* [Scene item visibility](Scene-item-visibility#scene-item-visibility-action)
-* Screenshot
-* [Sequence](Sequence-action)
-* Source
-* Streaming
-* Studio mode
-* Switch scene
-* System tray notification
-* Timer
-* Transition
-* Twitch
-* [Variable](Variables#variable-action)
-* Virtual camera
-* Wait
-* [Websocket](Websockets#websocket-action)
+<details>
+  <summary>Conditions</summary>
+  <ul>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Audio-condition">Audio</a></li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Cursor-condition">Cursor</a></li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Date-condition">Date and time</a></li>
+    <li>File</li>
+    <li>Filter</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Hotkey#hotkey-condition">Hotkey</a></li>
+    <li>Idle detection</li>
+    <li>MIDI</li>
+    <li>Macro</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Media-condition">Media</a></li>
+    <li>OBS statistics</li>
+    <li>OpenVR</li>
+    <li>Plugin state</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Process-condition">Process</a></li>
+    <li>Profile</li>
+    <li>Recording</li>
+    <li>Replay buffer</li>
+    <li>Run</li>
+    <li>Scene</li>
+    <li>Scene item order</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Scene-item-transform-condition">Scene item transform</a></li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Scene-item-visibility#scene-item-visibility-condition">Scene item visibility</a></li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Slide-Show-condition">Slide Show</a></li>
+    <li>Source</li>
+    <li>Streaming</li>
+    <li>Studio mode</li>
+    <li>Timer</li>
+    <li>Transition</li>
+    <li>Twitch</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Variables#variable-condition">Variable</a></li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Video-condition">Video</a></li>
+    <li>Virtual camera</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Websockets#websocket-condition">Websocket</a></li>
+    <li>Window title</li>
+  </ul>
+</details>
 
+<details>
+  <summary>Actions</summary>
+  <ul>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Audio-action">Audio</a></li>
+    <li>File</li>
+    <li>Filter</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Http-action">Http</a></li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Hotkey#hotkey-action">Hotkey</a></li>
+    <li>MIDI</li>
+    <li>Macro</li>
+    <li>Media</li>
+    <li>Open Sound Control</li>
+    <li>Plugin state</li>
+    <li>Profile</li>
+    <li>Projector</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Random-action">Random</a></li>
+    <li>Recording</li>
+    <li>Replay buffer</li>
+    <li>Run</li>
+    <li>Scene collection</li>
+    <li>Scene item lock</li>
+    <li>Scene item order</li>
+    <li>Scene item transform</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Scene-item-visibility#scene-item-visibility-action">Scene item visibility</a></li>
+    <li>Screenshot</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Sequence-action">Sequence</a></li>
+    <li>Source</li>
+    <li>Streaming</li>
+    <li>Studio mode</li>
+    <li>Switch scene</li>
+    <li>System tray notification</li>
+    <li>Timer</li>
+    <li>Transition</li>
+    <li>Twitch</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Variables#variable-action">Variable</a></li>
+    <li>Virtual camera</li>
+    <li>Wait</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Websockets#websocket-action">Websocket</a></li>
+  </ul>
+</details>
 
 ## Macro tab overview
-By default the "Macro" tab is the second tab of the settings window.
+The "Macro" tab is the second tab of the settings window.
 
 The macro tab is mainly divided into three sections:
 1. The list of available macros.  
@@ -87,7 +95,7 @@ Each macro can be paused by unticking the checkbox next to its name.
 2. The conditions of the currently selected macro.
 3. The actions of the currently selected macro.
 
-![](https://i.imgur.com/8IAfibs.png)
+![ezgif-7-4695e4802d](https://github.com/user-attachments/assets/d7047e23-5b18-46f8-9750-d0b7d4dda907)
 
 With version 1.24.0 another section was introduced.  
 The "else action" section, which allows you to define actions to be executed in case the conditions are *not* met.  
@@ -98,40 +106,34 @@ You can access it by moving the other sections up.
 
 ## Creating a new macro
 
-In the following example we will create a macro to automatically switch to a scene "test1" if the output of a video source has not changed for a specified amount of time.
+In the following example we will create a macro to automatically switch to a scene "End Scene" if the output of a video source has not changed for a specified amount of time.
 
-First we switch to the Macro tab if you have not done so already. (1)
-Here we add a new macro by clicking the plus symbol on the lower left (2) and enter a name for our new macro.
+First we switch to the Macro tab if you have not done so already.
+Here we add a new macro by clicking the plus symbol on the lower left and enter a name for our new macro.
 
-![](https://obsproject.com/forum/attachments/macrotab-png.75836/)
+![CreateMaro1](https://github.com/user-attachments/assets/80189733-7282-48c5-aeca-7afc28e5d06c)
 
-
-Now we have to add the condition we want to trigger the automated scene switch by clicking the corresponding plus symbol (1) and selecting the type of the condition we want to use (2).
+Now we have to add the condition we want to trigger the automated scene switch by clicking the corresponding plus symbol (1) and selecting the type of the condition we want to use.
 As we want use video based scene switching we select the type "[Video](Video-condition)".
 
-![](https://obsproject.com/forum/attachments/videocondition-png.75837/)
-
+![CreateMaro2](https://github.com/user-attachments/assets/bd591e35-ec4e-4c62-93a6-f2c8a8b74469)
 
 The next step is to configure the settings of this condition.
-We select the video source we want to monitor (1) and the type of monitoring we want to take place (2).
-For this particular use case we choose "hos not changed".
-Finally we add the time constraint by pressing the small clock icon (3) and configure it to our liking.  
-For more information regarding time constraints see [here](Macro-time-restrictions).
-
-![](https://obsproject.com/forum/attachments/videoconditionsettings-png.75838/)
+We select the video source we want to monitor (Media Source) and the type of monitoring we want to take place ("has not changed").
+Finally we add a [duration modifier](https://github.com/WarmUpTill/SceneSwitcher/wiki/Macro-duration-modifiers) by pressing the small clock icon  and configure it to our liking.  
 
 As a last step we have to specify the action that has to be performed if the condition we specified above is true.  
 To do this we have to add a new action to our macro by pressing the plus button in the lower middle of the macro tab.
-![](https://obsproject.com/forum/attachments/addaction-png.75840/)
-
 
 The default action that is chose is already our desired one - "Switch scene" - so we do not have to adjust the type of the action.
-However we have to select the scene we want to switch to (1) the transition type we want to use (2) and the duration of the transition (3).
-(The duration can be left at "0" to use whatever is configured as the current transition duration)
+However, we have to select the scene we want to switch to and the transition type we want to use.
 
-![](https://obsproject.com/forum/attachments/switchscenesettings-png.75841/)
+![CreateMaro3](https://github.com/user-attachments/assets/540829ac-7927-4397-be1e-4f065eec016b)
 
 The macro is now set up and will be active if the [plugin is running](Starting-and-stopping-the-plugin).
+
+Here is a quick demo:  
+![CreateMaro4](https://github.com/user-attachments/assets/3fc6777d-da90-4e01-88da-43da2000adb8)
 
 ## Additional macro settings
 
