@@ -9,10 +9,13 @@ The plugin supports various types of conditions and actions:
   <summary>Conditions</summary>
   <ul>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Audio-condition">Audio</a></li>
+    <li>Clipboard</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Cursor-condition">Cursor</a></li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Date-condition">Date and time</a></li>
+    <li>Display</li>
     <li>File</li>
     <li>Filter</li>
+    <li>Folder watch</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Hotkey#hotkey-condition">Hotkey</a></li>
     <li>Idle detection</li>
     <li>MIDI</li>
@@ -23,6 +26,7 @@ The plugin supports various types of conditions and actions:
     <li>Plugin state</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Process-condition">Process</a></li>
     <li>Profile</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Show-text-source-with-latest-Twitch-follower#how-can-queues-be-created">Queue</a></li>
     <li>Recording</li>
     <li>Replay buffer</li>
     <li>Run</li>
@@ -37,6 +41,7 @@ The plugin supports various types of conditions and actions:
     <li>Timer</li>
     <li>Transition</li>
     <li>Twitch</li>
+    <li>USB</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Variables#variable-condition">Variable</a></li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Video-condition">Video</a></li>
     <li>Virtual camera</li>
@@ -49,6 +54,7 @@ The plugin supports various types of conditions and actions:
   <summary>Actions</summary>
   <ul>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Audio-action">Audio</a></li>
+    <li>Clipboard</li>
     <li>File</li>
     <li>Filter</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Http-action">Http</a></li>
@@ -60,6 +66,7 @@ The plugin supports various types of conditions and actions:
     <li>Plugin state</li>
     <li>Profile</li>
     <li>Projector</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Show-text-source-with-latest-Twitch-follower#how-can-queues-be-created">Queue</a></li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Random-action">Random</a></li>
     <li>Recording</li>
     <li>Replay buffer</li>
@@ -83,6 +90,7 @@ The plugin supports various types of conditions and actions:
     <li>Virtual camera</li>
     <li>Wait</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Websockets#websocket-action">Websocket</a></li>
+    <li>Window</li>
   </ul>
 </details>
 
