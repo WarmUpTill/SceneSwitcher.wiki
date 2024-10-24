@@ -145,7 +145,37 @@ Here is a quick demo:
 
 ## Additional macro settings
 
+### Run Macro
+
+You can use the "Run Macro" button to test the actions of the currently selected macro.  
+If the macro has actions in the "else" section, you can hold down the Shift key to run them instead of the regular actions.
+
+![other-options-run](https://github.com/user-attachments/assets/88a0e8a4-fccf-4125-899f-e3b39c588294)
+
+### Run macro in parallel to other macros
+
+If you check this box, the actions of the currently selected macro will be executed in parallel to the actions of other macros.  
+This can be useful if you have long running actions which would otherwise block the execution of other macros until they complete.
+
+![other-options-parallel](https://github.com/user-attachments/assets/6d8b38c5-1dd4-442a-a487-4bae47217f04)
+
+### Perform actions only on condition change
+
+If this option is checked, the actions or else-actions of the currently selected macro will only be executed when the overall condition result changed.  
+
+![other-options-on-change](https://github.com/user-attachments/assets/3dde1381-3f25-47ab-9b2c-c6534b84e1d7)
+
+So for example, if you have set up the following macro the "mute" and "unmute" of the microphone will only take place when the scene was changed to or away from to the "BRB Scene" scene.  
+So, you can manually mute or unmute the microphone after the fact.  
+With the option unchecked you will not be able to manually mute or unmute the microphone as it will immediately muted or unmuted again.  
+
+![image](https://github.com/user-attachments/assets/15e04797-846e-4b50-9f1c-778abe55a559)
+
+### More macro settings
+
 Additional macro settings can be found under the gear icon in the top right of the macro tab.
+
+![other-options-other](https://github.com/user-attachments/assets/708c4612-712c-4b42-a337-e72d21448e48)
 
 ![MacroSettings](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/d4afd675-5e30-4fea-b7e1-8563e3b64025)
 
