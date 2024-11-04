@@ -16,6 +16,8 @@ So you will have to create a macro, which has a Window and Process condition, to
 Those values will have to be assigned to variables and combined to match the format expected by the Window Capture source.  
 Finally you can set the setting named `Window` to the constructed string using the "Source" action.  
 
+As OBS uses the `'` and `#` characters internally to [separate those values](https://github.com/obsproject/obs-studio/blob/24ea5570876f86710812a7a7303497d708adbec0/libobs/util/windows/window-helpers.c#L8-L44), you will have to perform some additional "find and replace" operations if your window title can contains those characters.  
+
 ![image](https://github.com/user-attachments/assets/e8fab4f1-19ae-48a8-8501-4cdba1f11fe0)
 
 If you want to [import ](https://github.com/WarmUpTill/SceneSwitcher/wiki/Exporting-and-importing-individual-macros)the example you can use this code to do so:
