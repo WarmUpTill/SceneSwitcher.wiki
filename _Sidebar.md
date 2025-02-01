@@ -52,6 +52,5 @@
   * [Variables](Variables)
   * [Websockets](Websockets)
   * [Scripting](Scripting)
-  * [Scene groups](Scene-groups)
   * [Troubleshooting](Troubleshooting)
   * [Saving and loading settings](Saving-and-loading-settings)
