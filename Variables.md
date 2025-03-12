@@ -3,8 +3,10 @@
 Variables allow users to simplify complex [macro](Macros#what-are-macros) setups.  
 They each have a name and a value, which can be checked using the Variable condition and modified using the Variable action.  
 
-Variables can also be used in scene selections or scene item selections in place of scenes or sources.  
+For example, variables can be used in scene selections or scene item selections in place of scenes or sources.  
 In this case the value of the variable will be used to find the corresponding scene or source.  
+
+A common use of variables is to store [macro property](Macro-properties) values.
 
 ## Creating a new variable
 
