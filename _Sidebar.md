@@ -50,6 +50,7 @@
   * [Sequence action](Sequence-action)
   * [Action Queue example](Show-text-source-with-latest-Twitch-follower)
   * [Variables](Variables)
+  * [Macro properties](Macro-properties)
   * [Websockets](Websockets)
   * [Scripting](Scripting)
   * [Troubleshooting](Troubleshooting)
