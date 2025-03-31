@@ -1,3 +1,5 @@
+There are multiple ways to automatically cycle through a list of scenes, some of which are described below.  
+
 ## Single macro
 To automatically cycle through a list of scenes you can set up a macro similar to this one:
 
