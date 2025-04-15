@@ -8,6 +8,7 @@
   * [Motion detection](Motion-detection)
   * [Start other programs when starting OBS](Start-other-programs-when-starting-OBS)
   * [Crossfading audio during scene changes](https://www.youtube.com/watch?v=JNZNzdsmIN4)
+  * [Looping a set of media sources](Looping-a-set-of-media-sources)
   * [Switch scenes randomly](Switch-scenes-randomly)
   * [Re-shuffle VLC source](https://www.youtube.com/watch?v=jV7e_FjmrM0)
   * [Automatically switch scene if a game capture's target window no longer exists](Automatically-switch-scene-if-a-game-capture's-target-window-no-longer-exists)
