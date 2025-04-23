@@ -1,6 +1,7 @@
 # [Home](Home)
 # [FAQ](FAQ)
 # Example guides
+  * [Installation](Installation)
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
   * [Twitch Category Changer](Twitch-Category-Changer)
   * [Show text source with latest Twitch follower](Show-text-source-with-latest-Twitch-follower)
