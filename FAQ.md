@@ -1,6 +1,18 @@
 
 # Frequently asked questions:
 
+Installation
+
+<details>
+  <summary>How do I install this plugin?</summary>
+
+  ***
+  Installation instructions can be found [here](https://github.com/WarmUpTill/SceneSwitcher/wiki/Installation).  
+  ***
+
+</details>
+
+
 <details>
   <summary>Where did all my settings go?! I updated to OBS 28 and the tabs are all gone!</summary>
 
