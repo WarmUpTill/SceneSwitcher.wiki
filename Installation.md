@@ -100,4 +100,5 @@ For example:
 
 * Debian: `obs-advanced-scene-switcher`
 * Arch Linux: `obs-advanced-scene-switcher`
+* Fedora: There is a COPR repository available [here](https://copr.fedorainfracloud.org/coprs/tarulia/obs-studio-plugins/), providing the `obs-studio-plugin-advanced-scene-switcher` package.
 * ...
