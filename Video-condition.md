@@ -84,6 +84,8 @@ This is *not* the same as the video source having a black image as video output.
 
 An example of a video source having no output would be if a game capture source has no window to capture or all instances of a particular source are currently hidden. (Eye icon next to source) 
 
+However, checking source dimensions through "Source" condition has better performance. 
+
 ### Matches pattern
 
 This condition type is used if an exact matching of the video sources output is not possible.  
