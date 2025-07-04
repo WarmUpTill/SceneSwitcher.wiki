@@ -13,12 +13,14 @@ Important note:
 The settings being stored in as part of OBS' scene collection data has the effect that if you start OBS without the plugin and close OBS the scene collection data will no longer contain any of the plugin's data.  
 
 ## How to create and import a backup of your settings
-If you want to back up your settings for the currently active scene collection you have the option to export (1) them to a file on the General tab in the "Save / load settings" section.  
-The resulting file contains all your advanced scene switcher settings of the current scene collection in JSON format.  
+To back up your settings to a file click the "Export" button (1).  
+The button can be found in the "Save / load settings" section of the [General tab](https://github.com/WarmUpTill/SceneSwitcher/wiki/General-tab-overview).  
 
-You can import settings by clicking the "Import" button (2) in the "Save / load settings" section of the General tab.
+You can import settings from a file by clicking the "Import" button (2).
 
 ![SaveLoad](https://user-images.githubusercontent.com/19472752/188225094-227806e4-1238-4f7e-aef6-b42b6ca3826e.PNG)
+
+If you use multiple scene collections, you will have to export and / or import the settings for each collection separately.
 
 ## Automatic backups
 
