@@ -1,7 +1,41 @@
-This section will describe how to use the scripting API to add custom macro conditions and actions.  
+This section will describe how to use the "Script" condition and action type as well as the scripting API to add custom macro conditions and actions.  
 The API is not limited to scripts or Python, but the examples showcased here will only be using Python for brevity.  
 
 # Examples
+
+## Inline scripts
+
+The "Script" action and condition type can be used to create custom conditions or actions using the scripting languages supported by OBS.  
+
+<img width="772" height="274" alt="" src="https://github.com/user-attachments/assets/8d45b614-eda5-4141-bb0b-90c7f2902b0c" />
+
+The content of those scripts can be read from a file or directly entered in the action or condition.  
+When using files as input, it is crucial that the correct file extension is used, as this will determine the scripting language OBS will use when parsing the file. (E.g., `.py` for Python scripts or `.lua` for LUA scripts)  
+It is mandatory for the scripts to include the OBS scripting runtime as `obs`. (E.g., `import obspython as obs` for Python and `obs = obslua` for LUA)
+
+The `run` function will be the entry point for the condition check or the action run.  
+A boolean value of `true` or `false` shall be returned by the `run` function to indicate whether or not a condition should evaluate to `true`.  
+"Script" actions should also return a boolean value of either `true` or `false`, although the result is ignored.  
+
+### How it works
+
+The Advanced Scene Switcher plugin will automatically append the required code to establish the communication between the script and itself.  
+Signal handlers are used for this purpose.  
+Here is an example of what this might look like:
+
+```
+def script_load(settings):
+    def run_wrapper(data):
+        id = obs.calldata_string(data, "id")
+        if id == 12345:
+            ret = run()
+            obs.calldata_set_bool(data, "result", ret)
+    sh = obs.obs_get_signal_handler()
+    obs.signal_handler_connect(sh, "advss_run_temp_script", run_wrapper)
+```
+
+Each script will be assigned a unique `id`.
+Whenever the signal `advss_run_temp_script` is emitted by the plugin each script will check if the `id` emitted with this signal matches its id and execute the `run` function if applicable.
 
 ## Custom macro condition
 
