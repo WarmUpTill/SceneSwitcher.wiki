@@ -179,6 +179,7 @@ Additional macro settings can be found under the gear icon in the top right of t
 
 ![MacroSettings](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/d4afd675-5e30-4fea-b7e1-8563e3b64025)
 
+For example you can create [docks](Macro-docks) to control you macros without having to open the macro tab.  
 
 ## In which order are macros executed?
 
