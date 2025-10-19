@@ -35,6 +35,7 @@
   * [Creating a macro](Macros#creating-a-new-macro)
   * [Pausing macros](Pausing-macros)
   * [Macro duration modifiers](Macro-duration-modifiers)
+  * [Macro docks](Macro-docks)
   * [Exporting and importing individual macros](Exporting-and-importing-individual-macros)
   * [Audio condition](Audio-condition)
   * [Cursor condition](Cursor-condition)
