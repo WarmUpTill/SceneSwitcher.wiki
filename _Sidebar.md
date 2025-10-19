@@ -31,6 +31,7 @@
 # Explanations
   * [General tab overview](General-tab-overview)
   * [Starting and stopping the plugin](Starting-and-stopping-the-plugin)
+  * [Macro tab overview](Macros#macro-tab-overview)
   * [Macros explained](Macros#what-are-macros)
   * [Creating a macro](Macros#creating-a-new-macro)
   * [Pausing macros](Pausing-macros)
