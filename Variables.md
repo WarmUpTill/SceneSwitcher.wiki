@@ -78,7 +78,12 @@ It supports ...
 
   The default value will be 0.0 if a given variable is not a valid number.
 
+### Variables as inputs for Macros
 
+It is also possible to use variables as inputs when running macros via the `Macro` action type.    
+You can specify which variables are accepted as input for a given macro in its settings dialog.  
+
+![336950425-51911985-4010-4c9c-b402-2afcafb4caef](https://github.com/user-attachments/assets/2ab7240a-fa9c-4b1b-9438-cdea1a834fed)
 
 ## Example "Podcast"
 
