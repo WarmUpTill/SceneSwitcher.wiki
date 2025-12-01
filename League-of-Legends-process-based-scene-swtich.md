@@ -1,0 +1,10 @@
+You can switch between game and lobby scenes based on if the `League of Legends.exe` is running as shown in this example:
+
+<img width="843" height="764" alt="image" src="https://github.com/user-attachments/assets/062f0585-04e4-4d65-93c5-55d74f1881c5" />
+
+If the process is running the plugin will switch to the scene with name `Game` and otherwise to the scene with the name `Lobby`.
+
+You can [import](https://github.com/WarmUpTill/SceneSwitcher/wiki/Exporting-and-importing-individual-macros) this example macro using this code:
+```
+AAAIynic3VXbbhoxEP0V5GdA3EoS3hpCWyTS0ELahyqKjHd218LYK9tLiRD/3pm9k7Sp1JdWfYhijud6zoz3yHZcWOPY5NuRab4DNmGLu0VrduC7RAFrs8iaNGGTkCsHbZbw1MGK7+EaYr6XxrJJr0AbNpYrBaoCRAxiOzU6kF4a7eZ6+dzC6GnMdYQxvE3xt9vKZHYAcadXnltf2TlvkrcijxJ+NP7G6DovVRYb66fSilT62Z6rlJNt02KaYoxdVcyUSptrDxat64JfNToyigyNQ687bDP/lNDxhGm09Bkve7Auy99HNDBiuwLvpY4c+VqIpMOYjea4DrjClm7QtKSC3L5KHZjvKE120WYxd59TfZ16T8FzO8SWJMMLFBn0qVvwTYPvWEaxwj8/D2td1jatybRl/DUcsBmG+Vgh9Bme5WTU88u7+xzDW3GWJK+oMKrzt7iFFpXdPfN4RwW95pJVTD5E1TxAAx7snetkk90hsBNeBKPxxeWwMwrhsjO6Gr7pbHrjoMNhPIYxv+oFo5A90ytzz4etSrhKlPSo2dI4mU8Wrk1C69Mfjk/t4ozxTw9FgBnWlgf5te+gP6h8B6Mr8i2H44PxW3hypZwZnzmG7g8V7U3ImyhSsHwO14RmiR1EO9C+OZDCKMUTB8HLfTmfHtHE2O1TS2XHNgPNN4r882rP6JQkTGKNAOfQVJlIimxJgtRmW3prAhlK2ocj83IHj1ix85ZLnS+TA2rB/Xz/er/bP4TL5PjCAY9SaJmwtYAIMGgXDjSmocHW6hXAuwNKH8qIcuXNNV85L+k5yHs1ScEtFdDIi8xz8bdpdwI0PLrv0ouYlQVlDAmu95woQRgfGTg0WO03Oc1CrEBB4Xss79rlZ+M9/SsjNizZLUrIMARqqfPRX2eu/Vr7PxS1zTYK1/tee6nWVfT8o1B8SKjsdREEtYBqHf97PRZms3n65wWROkn9F24lUUaaPBC6bwIlQZ9SSEukysn63eGgO2SnH7HFDL8=
+```
