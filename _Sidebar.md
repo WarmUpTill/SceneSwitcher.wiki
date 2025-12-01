@@ -27,6 +27,7 @@
   * [Controlling audio source volume using MIDI devices](Variables#using-a-midi-device-to-control-the-volume-of-an-obs-source)
   * [Change capture window of Window Capture source](Change-capture-window-of-Window-Capture-source)
   * [Show URLs in clipboard in browser source](https://www.youtube.com/watch?v=ChNgRWtvcfM)
+  * [League of Legends process based scene swtich](https://github.com/WarmUpTill/SceneSwitcher/wiki/League-of-Legends-process-based-scene-swtich)
 
 # Explanations
   * [General tab overview](General-tab-overview)
