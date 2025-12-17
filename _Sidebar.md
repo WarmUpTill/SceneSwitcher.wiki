@@ -28,6 +28,7 @@
   * [Change capture window of Window Capture source](Change-capture-window-of-Window-Capture-source)
   * [Show URLs in clipboard in browser source](https://www.youtube.com/watch?v=ChNgRWtvcfM)
   * [League of Legends process based scene swtich](https://github.com/WarmUpTill/SceneSwitcher/wiki/League-of-Legends-process-based-scene-swtich)
+  * [Push-to-show source](https://github.com/WarmUpTill/SceneSwitcher/wiki/Push%E2%80%90to%E2%80%90show-source)
 
 # Explanations
   * [General tab overview](General-tab-overview)
