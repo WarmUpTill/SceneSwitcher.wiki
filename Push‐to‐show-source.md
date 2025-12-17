@@ -1,0 +1,8 @@
+If you want a given source to only be visible while a hotkey is pressed and be hidden otherwise you can set up a macro like this:  
+
+<img width="774" height="686" alt="img" src="https://github.com/user-attachments/assets/c9972c11-9f5d-4862-aaa1-8b715be4cc15" />
+
+You can [import](github.com/WarmUpTill/SceneSwitcher/wiki/Exporting-and-importing-individual-macros) it using this code:
+```
+AAAHunic7VTfb9owEP5XkJ8DIgttV94GpRraurLRbZqmChnnSCyCHdlOSoX433fnkBBo1T3uZQ8I5/N99+O7O+/YhgujLRv+3jHFN8CGbLLlmzwDFrDE6CJnwxXPLAQs54WFOS9hBCkvpTZs2D+gLRvDswyyBhApiPVYq1g6qZWdqtm5hVbjlKsEfThT4Lddy3yyBXGv5o4b19hZp/MPovKy+qLdjVbHuJRZqo0bSyMK6SYlzwpOtm2LcYE+Nk0yY0ptqhwYtD4m/KbRjpFnaB36vShg7jmn4x7DKOm8LiUY6+OHiMZarOfgnFSJJa6BRFr02SqOq5hnWNINmtZSEO2nVLF+wrb4i4Cl3H4r1KhwjpxXdojNqA0vUFTQFfYzX7b0TmWSZvhz09WxLw+mOIppav8PsMViGMZjh0af4D4mo5pf3n2vMLwVJ0GqjA5Gx/gdbqBDafdOGLeU0FsUnzFxSKppjAY8Lq3t+qnuEthdcRFG76O4ezmIou7gml92l1G07PaX4nIlonAQXwzYWb88vRq2JuA8z6TDns20ldVk4crktDrh9dU+OJyj6Gr/eHAwwdwqJ29wo4uGG171iVsPx0ft1vBs63Z6PSsM6Y+N7G3I6STJYHYOHwX1gS0kG1CuPZBCZxnPLcQv9+V0ekQbY3fPncwfAwaKLzPiV9meyCmpMWmVUMAynUjhdyQujF/SOx3LlaR12DEnN7DAhK0zXKpqlyxQBfb19ev/bf1o/8AKGtjCph2nOzbFjQoYpjPC7fKaeK3Y/Wi++DT5tbgN+4xa4V+vmQFr68oI5eJfa2kFKFiU0sqlxMkiVT00hwxENWC7gyr4OgmuSnwLjnfsDqVl+wNp6mDzCrFPsbYPrXP1j9boYWT0k8WO7Ws5SH/UBpqZ/6/PmT4h6SNVXrgf3EiqgCR6JLRsAzXjawFFjTQlsrAXvetdsP0frcaxww==
+```
