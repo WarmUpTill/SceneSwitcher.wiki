@@ -40,7 +40,7 @@ Once that is complete launch OBS and you should be able to see the Advanced Scen
 
 ### Notes
 
-* It might be necessary to remove quarantine flag from the `pgk` file you downloaded, if you see a dialog like this, when trying to run the installer:
+* It might be necessary to remove quarantine flag from the `pkg` file you downloaded, if you see a dialog like this, when trying to run the installer:
   
   <img width="267" height="340" alt="image" src="https://github.com/user-attachments/assets/058240f5-e3aa-42fc-a162-f3cb4a263ca9" />
   
