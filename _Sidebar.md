@@ -4,7 +4,7 @@
   * [Installation](Installation)
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
   * [Twitch Category Changer](Twitch-Category-Changer)
-  * [](Hotkeys-to-control-counter-in-text-source-(e.g.-death-or-win-counter))
+  * [Hotkeys to control counter in text source (e.g. death or win counter)](Hotkeys-to-control-counter-in-text-source-(e.g.-death-or-win-counter))
   * [Show text source with latest Twitch follower](Show-text-source-with-latest-Twitch-follower)
   * [Detect elements on screen and hide them automatically](Activate-overlay-to-hide-parts-of-the-screen)
   * [Motion detection](Motion-detection)
