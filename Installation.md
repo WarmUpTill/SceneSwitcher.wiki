@@ -96,14 +96,6 @@ flatpak install com.obsproject.Studio.Plugin.SceneSwitcher
 
 Note that due to the Flatpak sandboxing some functionality might be limited.
 
-## Snap
-
-The plugin is included in the following snap package.
-
-```
-sudo snap install obs-studio
-```
-
 ## Other
 
 Some distributions offer the option to install the plugin via their respective package manager.  
