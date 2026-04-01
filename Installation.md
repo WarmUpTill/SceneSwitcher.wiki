@@ -21,6 +21,18 @@ Once the installation is complete open up OBS and the `Advanced Scene Switcher` 
 If you want to manually install the plugin download the `advanced-scene-switcher-*-windows-x64.zip` archive instead.  
 Extract the contents of this archive into your OBS installation directory, so that the contents of the `data` folder will be merged into OBS' `data` folder and the contents of the `obs-plugins` folder will be merged into OBS' `obs-plugins` folder.
 
+## Steam
+
+Download the `advanced-scene-switcher-*-windows-x64.zip` archive of the version of the plugin you want to install.
+
+Next, locate your OBS installation directory by right-clicking OBS in your Steam library and selecting **Manage** → **Browse local files**.
+
+<img width="383" height="385" alt="image" src="https://github.com/user-attachments/assets/4fc10c69-0daa-4959-a377-12a818ff93e3" />
+
+Extract the contents of the `advanced-scene-switcher-*-windows-x64.zip` archive into this directory, so that the contents of the `data` folder will be merged into OBS' `data` folder and the contents of the `obs-plugins` folder will be merged into OBS' `obs-plugins` folder.
+
+Once the extraction is complete, launch or restart OBS and the `Advanced Scene Switcher` entry should be available in the `Tools` menu.
+
 # MacOS
 
 ## Installer
