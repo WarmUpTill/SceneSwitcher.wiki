@@ -1,4 +1,4 @@
-You can use the "Hotkey" condition to trigger the action to press the "Refresh cache of current page" button of the Browser source's settings window with a "Source" action.  
+You can use the "[Hotkey](https://github.com/WarmUpTill/SceneSwitcher/wiki/Hotkey#hotkey-condition)" condition to trigger the action to press the "Refresh cache of current page" button of the Browser source's settings window with a "Source" action.  
 
 <img width="777" height="553" alt="image" src="https://github.com/user-attachments/assets/a73384d4-dfbd-4650-81c2-596c762c727e" />
 
