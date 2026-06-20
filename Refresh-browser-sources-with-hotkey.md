@@ -1,0 +1,9 @@
+You can use the "Hotkey" condition to trigger the action to press the "Refresh cache of current page" button of the Browser source's settings window with a "Source" action.  
+
+<img width="777" height="553" alt="image" src="https://github.com/user-attachments/assets/a73384d4-dfbd-4650-81c2-596c762c727e" />
+
+You can [import](https://github.com/WarmUpTill/SceneSwitcher/wiki/Exporting-and-importing-individual-macros) this example using this code:
+
+```
+AAAHrHic1VVNb9swDP0rhk4bEBdJ+p3b0mZogXYNmq47FEXByrQtRJEMSU5TBPnvoyzbcdKiO++QQKAeycdHUl6zBXCjLRs9rZmCBbIRm6xgUUhkPZYZXRZslIK02GMFlBZnsMQx5rAU2rBRv7Z2MAakRNkaeI58fqFVIpzQyl6r6T4CuL95MCLL0NzqhIINeszORTFZIb9TMwfGtWjrdPGDh1jpL+0utdpm9/xybdyFMLwUbrIEWYLHdhEXJcVYtJQuPMFr5dAQekv7S9Ca+cjYOfQPDnvMvRf+uKE0SrhKnSUaW+UfkDXRfD5D54TKrPc1mAlLMTvFgUpAUkmXBGUjZ0oMbn+ESvQbNae66LEc7H2pxqVzPnjAkW3qm/HBSgq60t7Aa0f1XGS5pJ+7TrfdeTDlVkzTxH/AFRXDKB+r271jr3IyX/PHu9/BRrd8J0lgVIO2+SMwGHnaBzsePz2hr1wqxt7HS3WdEACSpbVxNduxN8YnZ2fD0+FwGCd4OoyPjjGNAQYn8fH54OT19BiGHDzNnX5V7mHY2oSzQgpHPZtqK8JkPT3XyAmRCOjPQU27r7Sb47vd3atgDMBaya7J6SyTON03bzWqFthitkDlujPGtZRQWEzadEswt1AUBJisCpq3zlW7Hbuzwrs2dvseyerYY6jgVXr/MGqteMNuFk/tmdQUvi95IN9jUmeCVyuSlKbaUVp9kQq/DWvmxAJfqDjrDAgVVsmir9Z+vn39f22fXz+0PPC/x9SgzaOrhg39j2nDalH9sk8JYJvSNs/NM/W/6Gx1abgf6PrgNQ369Jpnfmz0myW5N01tbHTU4OvKmpdkHYKaIJvSHEgjFhQ1ogjOrFG1uo10GvHSGJIpKiBDn0aoonS36HKdhI52c7VZhH2RlEG+pKL6CAXeg/1sNx4TeUz0bay1/M6qjVUlyDriYxgO5mPgongEsyODSFZsFA9qwfZ337a9ZVWhwj/+EjiGL1R/x3ZnEgxfQ+AcC3cp6BHP6r764cH2abBhxiopiJHwjQ2de+4wYIODw6MDeqfi7Px8eJKev56xzV918K3T
+```
