@@ -25,12 +25,12 @@ Extract the contents directly into `C:\ProgramData\obs-studio\plugins\`
 (press Win+R and type `%ProgramData%\obs-studio\plugins` to open that folder).  
 The result should be `C:\ProgramData\obs-studio\plugins\advanced-scene-switcher\...`
 
- * **`advanced-scene-switcher-*-windows-x64-legacy.zip`** - for older OBS versions, portable installs, or if the recommended archive does not work  
+ * **`advanced-scene-switcher-*-windows-x64-portable.zip`** - for older OBS versions, portable installs, or if the recommended archive does not work  
 Extract the contents into your OBS installation directory (e.g. `C:\Program Files\obs-studio\`), merging the `data` and `obs-plugins` folders with the existing ones.
 
 ## Steam
 
-Download the `advanced-scene-switcher-*-windows-x64-legacy.zip` archive of the version you want to install.  
+Download the `advanced-scene-switcher-*-windows-x64-portable.zip` archive of the version you want to install.  
 Locate OBS in your Steam library, right-click → **Manage** → **Browse local files**, and extract the contents of the archive into that directory, merging the `data` and `obs-plugins` folders with the existing ones.
 
 <img width="383" height="385" alt="image" src="https://github.com/user-attachments/assets/4fc10c69-0daa-4959-a377-12a818ff93e3" />
