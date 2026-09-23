@@ -25,3 +25,14 @@ If you should switch to a different scene and switch back to "A" the condition w
 For example, assuming you just switched to scene "A", the following condition will return true when scene "A" is active, but also return true if you just switched away from scene "A" within the last X seconds.  
 ![Within the last](https://user-images.githubusercontent.com/19472752/173440595-a8f41c7a-d325-4c63-9ccb-8d7b987cd8d8.PNG)
 
+## Events that happen between evaluation ticks
+
+Macro conditions are only evaluated once per evaluation interval, not continuously.
+Whether a duration modifier "notices" something that happened briefly between two evaluation ticks depends on how the underlying condition tracks its internal state - this differs between condition types.
+
+For example, with an evaluation interval of one second, consider the "Hotkey" condition combined with a "for at least 1 second" duration modifier: if the hotkey is pressed, then released and pressed again before the next evaluation, and this repeats without a gap longer than the evaluation interval, the condition will still report the key as having been continuously pressed.
+This happens because the Hotkey condition currently only tracks whether the key is pressed *at the moment of evaluation*, so a brief release in between two evaluations goes unnoticed.
+
+Other condition types may track state differently and could behave differently in similar situations.
+If precise sub-interval timing matters for your use case, consider lowering the evaluation interval to reduce the size of this blind spot.
+
