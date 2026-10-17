@@ -12,25 +12,39 @@ Next open the downloaded installer and click on "More info" and "Run anyway" and
 
 ![InstallWindows2](https://github.com/user-attachments/assets/f86b4d76-f47f-44ce-ba23-2b61f05a4e18)
 
+The installer detects the installed OBS version and places the plugin files accordingly.
+If no OBS installation can be found, it will ask which OBS version you are using.
+
 Once the installation is complete open up OBS and the `Advanced Scene Switcher` entry should be available in the `Tools` menu:
 
 ![image](https://github.com/user-attachments/assets/5b65cec6-66ef-4510-970e-b3b07d1225b5)
 
 ## Manual install
 
-Two zip archives are available for Windows:
+OBS 33 changed the folder structure plugins are loaded from.
+Pick the zip archive matching your OBS version:
 
- * **`advanced-scene-switcher-*-windows-x64.zip`** - for OBS 28 and newer (recommended)  
+ * **`advanced-scene-switcher-*-windows-x64.zip`** - for OBS 33 and newer (recommended)  
 Extract the contents directly into `C:\ProgramData\obs-studio\plugins\`  
 (press Win+R and type `%ProgramData%\obs-studio\plugins` to open that folder).  
-The result should be `C:\ProgramData\obs-studio\plugins\advanced-scene-switcher\...`
+The result should be `C:\ProgramData\obs-studio\plugins\advanced-scene-switcher\advanced-scene-switcher.dll`.  
+For a portable OBS install, extract the contents into the `plugins` folder of your OBS installation directory instead.
 
- * **`advanced-scene-switcher-*-windows-x64-portable.zip`** - for older OBS versions, portable installs, or if the recommended archive does not work  
+ * **`advanced-scene-switcher-*-windows-x64-obs32.zip`** - for OBS 28 to 32  
+Extract the contents directly into `C:\ProgramData\obs-studio\plugins\`.  
+The result should be `C:\ProgramData\obs-studio\plugins\advanced-scene-switcher\bin\64bit\advanced-scene-switcher.dll`.
+
+ * **`advanced-scene-switcher-*-windows-x64-portable-obs32.zip`** - for OBS 32 and older, portable installs of those versions, or if the archive above does not work  
 Extract the contents into your OBS installation directory (e.g. `C:\Program Files\obs-studio\`), merging the `data` and `obs-plugins` folders with the existing ones.
+
+Plugin releases made before OBS 33 was supported only provide two archives:
+`advanced-scene-switcher-*-windows-x64.zip` uses the OBS 28 to 32 layout described above and `advanced-scene-switcher-*-windows-x64-portable.zip` corresponds to the `portable-obs32` archive.
 
 ## Steam
 
-Download the `advanced-scene-switcher-*-windows-x64-portable.zip` archive of the version you want to install.  
+For OBS 33 and newer follow the [manual install](#manual-install) steps using the `advanced-scene-switcher-*-windows-x64.zip` archive.
+
+For OBS 32 and older download the `advanced-scene-switcher-*-windows-x64-portable-obs32.zip` archive of the version you want to install.  
 Locate OBS in your Steam library, right-click → **Manage** → **Browse local files**, and extract the contents of the archive into that directory, merging the `data` and `obs-plugins` folders with the existing ones.
 
 <img width="383" height="385" alt="image" src="https://github.com/user-attachments/assets/4fc10c69-0daa-4959-a377-12a818ff93e3" />
