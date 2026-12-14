@@ -1,5 +1,9 @@
 ## When are my settings saved?
-The settings are saved each time you close the advanced scene switcher's settings dialog window or if you are shutting down OBS.
+The settings are saved each time you close the advanced scene switcher's settings dialog window or if you are shutting down OBS.  
+By default they are also saved when switching between macros on the Macro tab.  
+This can be turned off in the macro settings ("Save settings when switching between macros"), which can help if saving is slow because of a very large scene collection.
+
+External tools that modify the plugin settings in the scene collection file can ask the plugin to reload them using the [`AdvancedSceneSwitcherReloadConfiguration` websocket request](Websockets#reloading-the-settings).
 
 ## Where are the settings stored?
 

@@ -3,6 +3,12 @@
 Macro properties are temporary values available in the context of a [macro](Macros#what-are-macros) depending on what types of conditions and actions are being used.  
 You can assign those values to [variables](https://github.com/WarmUpTill/SceneSwitcher/wiki/Variables) for later use or occasionally directly use them in other action types.
 
+There are two ways to assign a macro property to a variable:
+* Use the "Set to macro property" option of the Variable action.
+* Enable "Assign outputs to variables" directly on the condition or action providing the property and select a variable for each property you want to keep. See [Saving macro properties directly to variables](Variables#saving-macro-properties-directly-to-variables).
+
+The "Macro property" condition can be used to check the value of a macro property directly.
+
 # Examples
 
 * This example macro will change the text being displayed by a text source to the file name of the file currently being displayed by a image slide show source.  
@@ -24,6 +30,12 @@ Please note that this list might not always be fully up to date.
 * All clipboard item MIME types
 
   All MIME types of the current item stored in clipboard separated with space, if available.
+
+### Create source
+
+* Source name
+
+  The actual name of the created source. If a source with the configured name already existed, a number is appended to the name.
 
 ### HTTP
 
@@ -47,6 +59,26 @@ Please note that this list might not always be fully up to date.
   * Connection timed out
   * Proxy connection failed
   * Unknown
+
+### Loop
+
+* Iteration count
+
+  The total number of iterations completed.
+
+### Macro
+
+#### Get macro info
+* Condition count
+* Action count
+* Else-action count
+* Paused
+
+  "true" or "false".
+* Run count
+* Seconds since last run
+
+  -1 if the macro has never been executed.
 
 ### Twitch
 
@@ -167,26 +199,16 @@ Please note that this list might not always be fully up to date.
 
 ### HTTP
 
-* Status code
+* Method
+* Request path
 * Message body
-* Error
 
-  Empty when no error occurred.  
-  Other possible values:
-  * Could not establish connection
-  * Failed to bind IP address
-  * Failed to read connection
-  * Failed to write connection
-  * Maximum redirect count exceeded
-  * Connection handling canceled
-  * SSL connection failed
-  * SSL certificate loading failed
-  * SSL server verification failed
-  * Unsupported HTTP multipart boundary characters
-  * Compression failed
-  * Connection timed out
-  * Proxy connection failed
-  * Unknown
+### Macro
+
+* Run count
+* Matched count
+
+  The number of macros of which the condition state was true.
 
 ### Media
 
@@ -251,9 +273,18 @@ If the source supports playlists, this time is respective to the current playlis
 
 * Message
 
+### Now Playing
+
+* Title
+* Artist
+* Album
+* App name
+* Playback status
+
 ### Process
 
 * Process name
+* Process path
 
 ### Queue
 
@@ -304,6 +335,10 @@ If the source supports playlists, this time is respective to the current playlis
 * Source width
 * Settings string
 * Setting value
+
+### Speech Recognition
+
+* Transcribed speech
 
 ### Stream Deck
 
@@ -575,6 +610,13 @@ If the source supports playlists, this time is respective to the current playlis
 * Pattern count
 
   The number of times the given pattern has been found in a given video input frame.
+* Similarity Rating
+* Match X coordinate
+* Match Y coordinate
+* Match width
+* Match height
+
+  The position and size of the match in the video input frame.
 
 #### Contains object
 * Object count
@@ -593,6 +635,7 @@ If the source supports playlists, this time is respective to the current playlis
 * Average color
 
   The average RGB color in a given video input frame in HexArgb format.
+* Dominant color
 
 ### Websocket
 
@@ -601,5 +644,9 @@ If the source supports playlists, this time is respective to the current playlis
 ### Window
 
 * Window title
+* Window X position
+* Window Y position
+* Window width
+* Window height
 * Window class (Windows)
 * Window text (Windows)

@@ -29,3 +29,10 @@ The type of condition check can be selected at (1).
 Supported check types are:  
 * Whether an audio source's configured volume level is above, below, or exactly at a specific value
 * Whether an audio source is muted or unmuted
+
+## Other check types
+
+* **Sync offset**: Checks the audio sync offset of the source.
+* **Audio monitoring**: Checks the audio monitoring type of the source (for example "Monitor Only" or "Monitor and Output").
+* **Audio balance**: Checks the audio balance of the source.
+* **Audio track**: Checks whether the source is enabled on a specific audio track.

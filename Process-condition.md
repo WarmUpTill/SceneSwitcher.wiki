@@ -11,6 +11,12 @@ Note that this can only ever be true for processes that have some sort of window
 
 The currently focussed process will be displayed at the bottom of the condition if the option (2) is selected.  
 
+You can also check the path of the process binary by enabling "Match binary path".  
+This is useful to tell apart processes that share the same name, but were started from different locations.  
+The path also supports regular expressions.
+
+The name and path of the matching process are available as the [macro properties](Macro-properties#process) "Process name" and "Process path".
+
 ## Windows specific notes
 
 If you want to know the process name of a particular application that is shown in the task manager's "Processes" tab, right click on the given process and select "Properties".

@@ -20,6 +20,30 @@ Now paste the content you copied earlier in the dialog that opened up and click 
 The macros will now be added to your macro list.  
 In case a name conflict with an already existing macro comes up you will be asked if you want to rename the new macro or skip its import.
 
+## Exporting additional content
+
+The export dialog can include more than just the macros.  
+Under "Export Additional Content" you can select:
+* Variables. Variables used by the exported macros are selected by default.
+* Action queues.
+* HTTP servers.
+* Twitch connections.
+* Websocket connections.
+
+These are imported together with the macros.  
+Note that the exported data might contain sensitive information, such as connection passwords or tokens, so be careful when sharing it.
+
+Check "Use plain text" to export readable JSON instead of the compressed export string.
+
+## Import prompts
+
+When sharing macros with other people, some values, like scene names, sources or file paths, often only exist on your setup.  
+Click "Define import prompts..." in the export dialog to mark such values as replaceable.  
+For each value you can set the prompt shown to the person importing the macro, the type of value (for example plain text, a scene, a source, a file or a selection from a list) and a default value.  
+
+When the macros are imported, a dialog asks for each of these values and replaces them in the imported macros.  
+Fields left empty are imported as empty values.
+
 ## Limitations
 
 If an imported macro is referencing scenes, sources, transitions, or similar items, which do not exist in the scene collection, this information will be lost upon import. So, for example, an action switching scenes might no longer have a transition type selected if the particular transition type does not exist in the scene collection into which the macro was imported.

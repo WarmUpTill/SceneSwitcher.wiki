@@ -11,15 +11,21 @@ To change the "paused" state of a macro you can ...
 ### Manually pause macros on the macro tab
 To pause a macro untick the checkbox in front of the macros name.  
 To unpause it tick the checkbox.  
+You can also select multiple macros and use the "Pause" or "Unpause" entries of the context menu.  
+Unticking the checkbox of a [macro group](Macros#macro-list) pauses all macros in that group.  
 
 ### Use hotkeys pause macros
-Each macro will automatically register hotkeys to pause, unpause, or toggle the paused state of macros.  
+By default each macro registers hotkeys to pause, unpause, or toggle the paused state of the macro.  
 The keys can be bound in OBS' settings menu.  
+The hotkeys can be turned off for individual macros and for new macros in the macro settings (see below).  
 ![PauseHotkey](https://user-images.githubusercontent.com/19472752/158070086-aa061b46-8c87-4fd2-b050-f03a09b0aa86.PNG)
 
 ### Use the action "Macro" to pause macros
 The macro action "Macro" can be used to pause or unpause other macros or even the currently running macro.  
 ![PauseAction](https://user-images.githubusercontent.com/19472752/158070240-40d47ed7-d0e1-49a7-8dfe-833fd4eaabce.PNG)  
+
+### Pause state on startup
+In the macro settings you can choose whether a macro starts paused, unpaused, or in the state it was last in when OBS is started.
 
 ### How to enable registering of pause hotkeys for a given macro / new macros
 

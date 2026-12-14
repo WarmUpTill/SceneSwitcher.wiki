@@ -19,13 +19,23 @@ Note how the "and not" logic selection affects the value of the second timer con
 
 To track down issues you can consider [pausing macros](Pausing-macros) one by one, to narrow down the problematic macro.
 
+## Plugin stays stopped after a crash
+
+If OBS did not shut down cleanly, for example due to a crash or freeze, the plugin asks on the next start whether it should stay stopped.  
+This helps if one of your macros causes the crash.  
+You can turn off this question on the [General tab](General-tab-overview#general-behavior).
+
 ## Logging
 
-You can also enable a much more verbose log on the General tab.  
-Its output will be indicating the state of each condition and which actions are performed.  
+The amount of information the plugin writes to the OBS log can be selected using the "Log level" setting on the [General tab](General-tab-overview#general-behavior):
 
-![Verbose](https://github.com/user-attachments/assets/1ee76c9f-0fc7-4d52-9393-742d715aefe8)
+* **Disable logging**: The plugin does not write to the log.
+* **Default**: Only general information, such as the plugin being started or stopped, and errors.
+* **Log executed macros**: Additionally logs which macros were executed.
+* **Log performed actions**: Additionally logs which actions were performed.
+* **Verbose logging**: Additionally logs the state of each condition and much more detail.
 
+The "Verbose logging" level is the most helpful when diagnosing issues.  
 But please keep in mind that these logs can grow pretty fast, so it is not recommended to leave the setting turned on all the time.  
 In some older versions of OBS the built in log viewer might not be able to handle the logging load.
 

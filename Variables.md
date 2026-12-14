@@ -35,6 +35,20 @@ Next click the "Properties" entry and a dialog like described above will open in
 
 The gear icon will also allow you to rename or remove existing variable.
 
+## Variables tab
+
+All variables are listed on the "Variables" tab.  
+Here you can add, edit and remove variables and see their current value.  
+The tab also shows:
+* The save / load behavior of each variable.
+* When each variable was last used and last changed. Hover over the "Last changed" column to see how often the value changed and its previous value.
+* How many macros use each variable. Hover over the "Used by" column to see which macros these are.
+
+You can search the list by name, by value, or both.  
+Variables can also be shown in a dock using the "Add dock" option.
+
+To find the macros using a specific variable on the Macro tab, use the "Variable" option of the [macro search](Macros#macro-list).
+
 ## Variable condition
 
 ![VarCond](https://user-images.githubusercontent.com/19472752/193638777-67d78b75-0742-4c0b-b714-66a2c1e7b401.PNG)
@@ -43,10 +57,10 @@ The Variable condition will allow you to test for various properties of the valu
 It supports checking if the variable ...  
  * equals a given value.
  * is empty.
- * equals a given number.
+ * is a number.
  * is less / greater than a given number.
  * has changed.
- * and more ...
+ * equals, is less than, or is greater than another variable.
 
 ## Variable action
 
@@ -54,11 +68,32 @@ It supports checking if the variable ...
 
 The Variable action will allow you to modify the value of a given variable in various ways.  
 It supports ...
- * setting the value of a variable.
- * appending to the value of a variable.
- * appending the value of another variable.
- * in-/ decrement the value of a given variable. (Assuming it is a valid number)
- * and more ...
+ * setting, appending to, copying, or swapping values of variables.
+ * in-/ decrementing the value of a given variable, rounding it, or evaluating a mathematical expression. (Assuming it is a valid number)
+ * text operations, like substrings, find and replace, padding, truncating, trimming whitespace, changing the case, or getting the length.
+ * JSON operations, like extracting a field, querying with JSONPath, accessing or getting the length of an array, or setting a field.
+ * setting it to the content of a file or the value of an environment variable.
+ * setting it to the current, previous or preview scene name, the current transition, or the name or number of scene items in a scene.
+ * setting it to the current date and time, a date and time with an offset, a Unix timestamp, or the time since the last scene change.
+ * generating a random number or selecting a random value from a list.
+ * setting it to a [macro property](Macro-properties).
+ * asking the user for a value (see below).
+
+### Asking the user for input
+
+The "Get user input" option shows a dialog when the action is performed and assigns the entered value to the variable.  
+You can choose the type of input, for example plain text, a file or folder, a scene, a source, a variable, a selection from a list, or a "Yes / No" or "OK / Cancel" question.  
+For "Yes / No" the variable is set to `yes` or `no`, for "OK / Cancel" it is set to `ok` or `cancel`. Closing the dialog counts as `no` or `cancel`.
+
+## Waiting for a variable to change
+
+The "Wait" action can wait until a variable meets a condition, for example until it equals a given value.  
+Optionally a timeout can be configured, after which the macro continues anyway.
+
+## Saving macro properties directly to variables
+
+Many conditions and actions provide [macro properties](Macro-properties).  
+Instead of adding a separate Variable action, you can enable "Assign outputs to variables" on the condition or action itself and select which variable each property should be saved to.
 
 ## Using variables
 

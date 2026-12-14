@@ -16,12 +16,17 @@ The plugin supports various types of conditions and actions:
     <li>File</li>
     <li>Filter</li>
     <li>Folder watch</li>
+    <li>Game capture</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Hotkey#hotkey-condition">Hotkey</a></li>
-    <li>Idle detection</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Http-action#http-condition">HTTP</a></li>
+    <li>Idle</li>
     <li>MIDI</li>
+    <li>MQTT</li>
     <li>Macro</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Macro-properties">Macro property</a></li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Media-condition">Media</a></li>
-    <li>OBS statistics</li>
+    <li>Now Playing (Windows only)</li>
+    <li>OBS stats</li>
     <li>OpenVR</li>
     <li>Plugin state</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Process-condition">Process</a></li>
@@ -34,8 +39,12 @@ The plugin supports various types of conditions and actions:
     <li>Scene item order</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Scene-item-transform-condition">Scene item transform</a></li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Scene-item-visibility#scene-item-visibility-condition">Scene item visibility</a></li>
+    <li>Screenshot</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Scripting">Script</a></li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Slide-Show-condition">Slide Show</a></li>
     <li>Source</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Speech-recognition-condition">Speech Recognition (beta)</a></li>
+    <li>Stream Deck</li>
     <li>Streaming</li>
     <li>Studio mode</li>
     <li>Timer</li>
@@ -46,7 +55,7 @@ The plugin supports various types of conditions and actions:
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Video-condition">Video</a></li>
     <li>Virtual camera</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Websockets#websocket-condition">Websocket</a></li>
-    <li>Window title</li>
+    <li>Window</li>
   </ul>
 </details>
 
@@ -55,14 +64,20 @@ The plugin supports various types of conditions and actions:
   <ul>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Audio-action">Audio</a></li>
     <li>Clipboard</li>
+    <li>Create source</li>
     <li>File</li>
     <li>Filter</li>
-    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Http-action">Http</a></li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Http-action">HTTP</a></li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Hotkey#hotkey-action">Hotkey</a></li>
+    <li>Log</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Loop-action">Loop</a></li>
     <li>MIDI</li>
-    <li>Macro</li>
+    <li>MQTT</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Macros#macro-action">Macro</a></li>
     <li>Media</li>
+    <li>OBS setting</li>
     <li>Open Sound Control</li>
+    <li>Play Audio File</li>
     <li>Plugin state</li>
     <li>Profile</li>
     <li>Projector</li>
@@ -77,8 +92,10 @@ The plugin supports various types of conditions and actions:
     <li>Scene item transform</li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Scene-item-visibility#scene-item-visibility-action">Scene item visibility</a></li>
     <li>Screenshot</li>
+    <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Scripting">Script</a></li>
     <li><a href="https://github.com/WarmUpTill/SceneSwitcher/wiki/Sequence-action">Sequence</a></li>
     <li>Source</li>
+    <li>Source Interaction</li>
     <li>Streaming</li>
     <li>Studio mode</li>
     <li>Switch scene</li>
@@ -110,6 +127,29 @@ The "else action" section, which allows you to define actions to be executed in 
 You can access it by moving the other sections up.  
 
 ![else](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/7f194ace-db5b-4c92-bc3a-1211adca5139)
+
+### Macro list
+
+Right clicking the macro list opens a context menu with options to add, rename, duplicate, remove, pause, unpause, [export or import](Exporting-and-importing-individual-macros) macros.  
+
+Macros can be organized in groups.  
+Select the macros and choose "Group Selected Macros" in the context menu, or add an empty group using "Add new macro group".  
+Groups can be nested inside other groups.  
+Use drag and drop to move macros in and out of groups.  
+Unticking the checkbox of a group pauses all macros it contains.  
+
+If many macros exist a search bar is shown above the macro list.  
+You can search by macro name, condition or action type, segment label, or by the variable a macro uses.  
+
+### Undo and redo
+
+Changes to macros, such as adding, removing, renaming, grouping or importing macros and adding, removing or changing the type of conditions and actions, can be undone and redone using the "Undo" and "Redo" entries of the OBS "Edit" menu or their keyboard shortcuts.  
+This can be disabled on the [General tab](General-tab-overview#general-behavior).
+
+### Conditions and actions
+
+Right clicking a condition or action lets you copy, paste or remove it, or set a custom label, which is displayed instead of the condition or action type.  
+Copied conditions and actions can also be pasted into other macros.
 
 
 ## Creating a new macro
@@ -159,15 +199,18 @@ This can be useful if you have long running actions which would otherwise block 
 
 ![other-options-parallel](https://github.com/user-attachments/assets/6d8b38c5-1dd4-442a-a487-4bae47217f04)
 
-### Perform actions only on condition change
+### Perform actions
 
-If this option is checked, the actions or else-actions of the currently selected macro will only be executed when the overall condition result changed.  
+The "Perform actions" selection controls when the actions or else-actions of the selected macro are executed:
 
-![other-options-on-change](https://github.com/user-attachments/assets/3dde1381-3f25-47ab-9b2c-c6534b84e1d7)
+* **always**: Every time the conditions are checked.
+* **only when result changes**: Only when the overall condition result of the macro changes from false to true or from true to false.
+* **only when any condition changes**: Only when the result of any individual condition changes.
+* **only when any condition becomes true**: Only when any individual condition changes from false to true.
 
-So for example, if you have set up the following macro the "mute" and "unmute" of the microphone will only take place when the scene was changed to or away from to the "BRB Scene" scene.  
+For example, if you have set up the following macro with "only when result changes", the "mute" and "unmute" of the microphone will only take place when the scene was changed to or away from the "BRB Scene" scene.  
 So, you can manually mute or unmute the microphone after the fact.  
-With the option unchecked you will not be able to manually mute or unmute the microphone as it will immediately muted or unmuted again.  
+With "always" you will not be able to manually mute or unmute the microphone as it will immediately be muted or unmuted again.  
 
 ![image](https://github.com/user-attachments/assets/15e04797-846e-4b50-9f1c-778abe55a559)
 
@@ -179,7 +222,29 @@ Additional macro settings can be found under the gear icon in the top right of t
 
 ![MacroSettings](https://github.com/WarmUpTill/SceneSwitcher/assets/19472752/d4afd675-5e30-4fea-b7e1-8563e3b64025)
 
-For example you can create [docks](Macro-docks) to control you macros without having to open the macro tab.  
+These include:
+* Checking the conditions of the macro at a custom interval.
+* Evaluating the conditions in parallel to other macros.
+* Short circuit evaluation of conditions.
+* Skipping the actions on startup.
+* Stopping and rerunning the actions if they are still running when the macro is triggered again.
+* The pause state of the macro on startup.
+* Registering [hotkeys to pause](Pausing-macros) the macro.
+* Sending a [websocket event](Websockets#vendor-events) when the macro finishes running its actions.
+* Defining [input variables](Variables#variables-as-inputs-for-macros).
+* Creating [docks](Macro-docks) to control the macro without having to open the macro tab.
+
+## Macro action
+
+The "Macro" action controls other macros. It can:
+* Pause, unpause or toggle the pause state of a macro.
+* Run the actions or else-actions of a macro, optionally only if its conditions are true or false, and set its [input variables](Variables#variables-as-inputs-for-macros).
+* Run a macro, which checks its conditions immediately and runs its actions or else-actions depending on the result.
+* Stop the actions of a macro.
+* Enable, disable or toggle individual actions of a macro.
+* Reset the run counter of a macro.
+* Get information about a macro, such as its pause state, run count and the time since it last ran, as [macro properties](Macro-properties#macro).
+* Define a nested macro with its own conditions, actions and else-actions directly inside the action.
 
 ## In which order are macros executed?
 

@@ -84,6 +84,29 @@ So assuming you have the following conditions set up in a given macro ...
 </details>
 
 <details>
+  <summary>I forgot the password to open the settings window. What can I do?</summary>
+
+  ***
+  The [settings lock](General-tab-overview#general-behavior) only prevents accidental changes.  
+  The password is stored as plain text in the scene collection file, in the `settingsLockPassword` field of the plugin's settings.  
+  Close OBS before editing the file, then set `settingsLockEnabled` to `false` or look up the password there.  
+  See [Saving and loading settings](Saving-and-loading-settings#where-are-the-settings-stored) for the location of the file.
+  ***
+
+</details>
+
+<details>
+  <summary>OBS asks whether to keep the plugin stopped when starting. Why?</summary>
+
+  ***
+  OBS did not shut down cleanly the last time, for example due to a crash or freeze.  
+  If one of your macros caused this, keeping the plugin stopped lets you fix the macro before it runs again.  
+  This question can be turned off on the [General tab](General-tab-overview#general-behavior).
+  ***
+
+</details>
+
+<details>
   <summary>Where do I report issues, bugs, or feature requests?</summary>
 
   ***
