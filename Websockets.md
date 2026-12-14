@@ -151,6 +151,26 @@ It is also possible to directly run a macro and (optionally) set variables using
                 ]
             }
         }
+    }
+}
+```
+
+Optional fields of the `requestData`:
+* `variables`: Variables to set before the macro runs.
+* `runElseActions`: Set to `true` to run the macro's else actions instead of its actions.
+* `clientRunId`: Any string you choose. It is returned in the response and in the `AdvancedSceneSwitcherMacroFinished` event, so you can match them to your request.
+
+The response contains:
+* `status`: One of `completed`, `failed`, `stopped`, `paused`, `skipped` or `startedInParallel`.
+* `runId`: A unique ID of this run.
+* `clientRunId`: Only if it was set in the request.
+
+```
+{
+    "status": "completed",
+    "runId": 42,
+    "clientRunId": "my-run-1"
+}
 ```
 
 To just modify the value of variables you can use the `AdvancedSceneSwitcherSetVariables` vendor request:
@@ -180,3 +200,129 @@ To just modify the value of variables you can use the `AdvancedSceneSwitcherSetV
     }
 }
 ```
+
+To read the values of variables you can use the `AdvancedSceneSwitcherGetVariables` vendor request.  
+Leave out the `variables` field to get all variables:
+
+```
+{
+    "op": 6,
+    "d": {
+        "requestType": "CallVendorRequest",
+        "requestId": "request-id",
+        "requestData": {
+            "vendorName": "AdvancedSceneSwitcher",
+            "requestType": "AdvancedSceneSwitcherGetVariables",
+            "requestData": {
+                "variables": [
+                    {
+                        "name": "My Variable"
+                    }
+                ]
+            }
+        }
+    }
+}
+```
+
+The response contains the name and value of each requested variable.  
+Variables that do not exist are skipped.
+
+```
+{
+    "variables": [
+        {
+            "name": "My Variable",
+            "value": "Some value"
+        }
+    ]
+}
+```
+
+## Controlling the plugin using VendorRequests
+
+The following vendor requests do not need any `requestData`.  
+Send them the same way as the requests above, using a `vendorName` of `AdvancedSceneSwitcher`.
+
+| Request type | Description | Response |
+| ----------- | ----------- | ----------- |
+| `AdvancedSceneSwitcherStart` | Starts the plugin | None |
+| `AdvancedSceneSwitcherStop` | Stops the plugin | None |
+| `IsAdvancedSceneSwitcherRunning` | Checks if the plugin is running | `{"isRunning": true}` |
+| `AdvancedSceneSwitcherVersion` | Returns the plugin version | `{"version": "1.30.0", "commit": "d529fdc9..."}` |
+| `AdvancedSceneSwitcherReloadConfiguration` | Reloads the plugin settings from the scene collection file | `{"success": true}` |
+
+For example, to stop the plugin:
+
+```
+{
+    "op": 6,
+    "d": {
+        "requestType": "CallVendorRequest",
+        "requestId": "request-id",
+        "requestData": {
+            "vendorName": "AdvancedSceneSwitcher",
+            "requestType": "AdvancedSceneSwitcherStop",
+            "requestData": {}
+        }
+    }
+}
+```
+
+### Reloading the settings
+
+`AdvancedSceneSwitcherReloadConfiguration` reads the plugin settings from the current scene collection file on disk and replaces the macros, variables and other plugin settings with them.  
+The rest of the scene collection is not affected.  
+This is meant for external tools that edit the plugin settings in the scene collection file.
+
+* If the plugin was running it is stopped, the settings are loaded and the plugin is started again. If it was stopped it stays stopped.
+* The request fails while the Advanced Scene Switcher settings window is open.
+* OBS writes the scene collection file whenever it saves, which overwrites changes made by other tools. Send the request right after modifying the file.
+
+On failure the response contains an error description:
+
+```
+{
+    "success": false,
+    "error": "settings window is opened"
+}
+```
+
+## Vendor events
+
+Besides `AdvancedSceneSwitcherEvent` the plugin emits these vendor events:
+
+| Event type | When | Event data |
+| ----------- | ----------- | ----------- |
+| `AdvancedSceneSwitcherStarted` | The plugin was started | None |
+| `AdvancedSceneSwitcherStopped` | The plugin was stopped | None |
+| `AdvancedSceneSwitcherMacroFinished` | A macro finished running its actions | See below |
+
+`AdvancedSceneSwitcherMacroFinished` is only sent if the option "Send websocket event when a macro finishes running its actions" is enabled in the macro settings.  
+It is not sent for nested macros.  
+It can generate many events if macros run frequently.
+
+```
+{
+    "d": {
+        "eventData": {
+            "eventData": {
+                "name": "Macro 3",
+                "runId": 42,
+                "clientRunId": "my-run-1",
+                "elseActions": false,
+                "status": "completed"
+            },
+            "eventType": "AdvancedSceneSwitcherMacroFinished",
+            "vendorName": "AdvancedSceneSwitcher"
+        },
+        "eventIntent": 512,
+        "eventType": "VendorEvent"
+    },
+    "op": 5
+}
+```
+
+* `elseActions`: `true` if the else actions were run.
+* `status`: Same values as in the `AdvancedSceneSwitcherRunMacro` response.
+* `clientRunId`: Only included if the macro was started by an `AdvancedSceneSwitcherRunMacro` request that set it.
