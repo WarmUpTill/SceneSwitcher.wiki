@@ -4,7 +4,7 @@
   * [Installation](Installation)
   * [Show webcam only when speaking](Show-webcam-only-when-speaking)
   * [Twitch Category Changer](Twitch-Category-Changer)
-  * [Automating the YouTube "Go Live" step](YouTube#example-automating-the-go-live-step)
+  * [Update Youtube thumbnail with a screenshot every 30 minutes](YouTube#example-update-the-thumbnail-with-a-screenshot-every-30-minutes)
   * [Hotkeys to control counter in text source (e.g. death or win counter)](Hotkeys-to-control-counter-in-text-source-(e.g.-death-or-win-counter))
   * [Show text source with latest Twitch follower](Show-text-source-with-latest-Twitch-follower)
   * [Detect elements on screen and hide them automatically](Activate-overlay-to-hide-parts-of-the-screen)
